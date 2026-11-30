@@ -1,6 +1,7 @@
 """CBOE 免费延迟期权链 → 做市商 GEX（gamma exposure）。
 
 数据源：cdn.cboe.com 延迟15-20分钟，无需key，含每张合约 gamma/delta/OI/IV。
+2026-11-30 起 CBOE 拦自动取数，改读 Mac 用 moomoo 算好推来的 data/gex_feed.json（见 fetch()）。
 方法：Perfiliev 标准做法的近似版
     每张合约 $gamma = gamma × OI × 100 × spot² × 0.01   （每1%位移的美元gamma）
     符号启发式：做市商 long call(+) / short put(−) —— 这是全行业通用但不可验证的
@@ -117,18 +118,41 @@ def compute_gex(chain: dict, today_et: str) -> dict:
     }
 
 
+# 2026-11-30：CBOE 11-19 晚起拦自动取数（403）。现在由她 Mac 上的 moomoo 取链，在 Mac 上用本文件的
+# compute_gex() 算好，只把结果写进 data/gex_feed.json（这是公开仓库，不放原始链）。
+# 先读这份；FEED_MAX_AGE_H 小时内的才用，否则再试 CBOE。
+FEED = Path(__file__).resolve().parent.parent / "data" / "gex_feed.json"
+FEED_MAX_AGE_H = 16
+
+
+def _read_feed() -> dict | None:
+    try:
+        g = json.loads(FEED.read_text(encoding="utf-8"))
+        at = dt.datetime.fromisoformat(g["fetched_at"]).replace(tzinfo=ZoneInfo("America/New_York"))
+        age_h = (dt.datetime.now(ZoneInfo("America/New_York")) - at).total_seconds() / 3600
+        return g if 0 <= age_h <= FEED_MAX_AGE_H else None
+    except Exception:
+        return None
+
+
 def fetch(archive_dir: str | Path, max_staleness_days: int = 3) -> DataPoint:
     dp = DataPoint(key="gex_net", value=None, as_of=None,
                    source="CBOE:delayed_quotes(_SPX)", tier=1,
                    fetched_at=now_iso(), unit="bn$/1%")
     today_et = dt.datetime.now(ZoneInfo("America/New_York")).date().isoformat()
-    try:
-        js = http_get(URL, timeout=60)
-        gex = compute_gex(js["data"], today_et)
-    except Exception as e:
-        dp.stale = True
-        dp.stale_reason = f"fetch_error:{type(e).__name__}:{str(e)[:80]}"
-        return dp
+    gex = _read_feed()
+    if gex:
+        dp.source = "moomoo OpenD(Mac 算好推来)"
+        today_et = gex["fetched_at"][:10]
+        gex = {k: v for k, v in gex.items() if k not in ("fetched_at", "source", "spot_method", "chain_note")}
+    else:
+        try:
+            js = http_get(URL, timeout=60)
+            gex = compute_gex(js["data"], today_et)
+        except Exception as e:
+            dp.stale = True
+            dp.stale_reason = f"fetch_error:{type(e).__name__}:{str(e)[:80]}"
+            return dp
 
     dp.value = gex["net_gex_bn"]
     dp.as_of = today_et
