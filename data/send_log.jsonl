@@ -180,3 +180,4 @@
 {"ts": "2026-11-30T14:11:22Z", "sent": false, "gate": "send", "dry_run": true, "api_ok": false, "why": ["rule:VIX期限结构转backwardation|not_fired->fired"], "muted": [], "chars": 621, "head": "*【11\\-30】今天没有新越线。*"}
 {"ts": "2026-11-30T21:26:31Z", "sent": false, "gate": "send", "dry_run": true, "api_ok": false, "why": ["rule:COT黄金净多极端|skipped->fired"], "muted": [], "chars": 511, "head": "*【11\\-30】今天没有新越线。*"}
 {"ts": "2026-11-30T21:29:08Z", "sent": false, "gate": "skip", "dry_run": true, "api_ok": null, "why": [], "muted": [], "chars": 501, "head": "*【11\\-30】今天没有新越线。*"}
+{"ts": "2026-12-01T03:48:18Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 496, "head": "*【12\\-01】今天没有新越线。*"}
