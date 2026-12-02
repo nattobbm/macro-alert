@@ -32,6 +32,17 @@
    ],
    "src": "jin10:今日重点关注",
    "kind": "speech"
+  },
+  {
+   "date": "2026-12-02",
+   "time_bj": "16:40",
+   "title": "欧洲央行行长拉加德发表讲话",
+   "speaker": "拉加德",
+   "tags": [
+    "其他"
+   ],
+   "src": "jin10:今日重点关注",
+   "kind": "speech"
   }
  ],
  "speeches": [
@@ -306,5 +317,5 @@
    "meaning_id": null
   }
  ],
- "fetched_at": "2026-12-01T14:17:12Z"
+ "fetched_at": "2026-12-02T11:46:05Z"
 }
