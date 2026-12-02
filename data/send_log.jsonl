@@ -185,3 +185,4 @@
 {"ts": "2026-12-01T14:17:16Z", "sent": false, "gate": "skip", "dry_run": true, "api_ok": null, "why": [], "muted": [], "chars": 455, "head": "*【12\\-01】今天没有新越线。*"}
 {"ts": "2026-12-02T11:46:09Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 430, "head": "*【12\\-02】今天没有新越线。*"}
 {"ts": "2026-12-02T14:21:06Z", "sent": false, "gate": "skip", "dry_run": true, "api_ok": null, "why": [], "muted": [], "chars": 415, "head": "*【12\\-02】今天没有新越线。*"}
+{"ts": "2026-12-02T16:25:26Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 431, "head": "*【12\\-02】今天没有新越线。*"}
