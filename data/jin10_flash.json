@@ -1,28 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-01",
-   "time_bj": null,
-   "title": "黄仁勋出席美国众议院听证会",
-   "speaker": null,
-   "tags": [
-    "其他"
-   ],
-   "src": "jin10:今日重点关注",
-   "kind": "speech"
-  },
-  {
-   "date": "2026-12-01",
-   "time_bj": "00:30",
-   "title": "欧洲央行行长拉加德发表讲话",
-   "speaker": "拉加德",
-   "tags": [
-    "其他"
-   ],
-   "src": "jin10:今日重点关注",
-   "kind": "speech"
-  },
-  {
    "date": "2026-12-02",
    "time_bj": "16:40",
    "title": "欧洲央行行长拉加德发表讲话",
@@ -46,5 +24,5 @@
   }
  ],
  "speeches": [],
- "fetched_at": "2026-12-04T21:29:19Z"
+ "fetched_at": "2026-12-05T02:40:10Z"
 }
