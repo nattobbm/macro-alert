@@ -192,3 +192,4 @@
 {"ts": "2026-12-04T14:16:00Z", "sent": false, "gate": "send", "dry_run": true, "api_ok": false, "why": ["node:日债30年利率|near->crossed", "judge:None|判据未触发->确认金融抑制主导"], "muted": ["node:外国央行借美元(FIMA)", "node:常备回购工具SRF有人用吗"], "chars": 607, "head": "*【12\\-04】市场在为「更松」定价：确认金融抑制主导。*"}
 {"ts": "2026-12-04T21:29:23Z", "sent": true, "gate": "send", "dry_run": false, "api_ok": true, "why": ["rule:贵金属板块背离|not_fired->fired"], "muted": [], "chars": 397, "head": "*【12\\-04】今天没有新越线。剧本判据仍是「确认金融抑制主导」。*"}
 {"ts": "2026-12-05T02:40:15Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 396, "head": "*【12\\-05】今天没有新越线。剧本判据仍是「确认金融抑制主导」。*"}
+{"ts": "2026-12-07T14:20:58Z", "sent": false, "gate": "send", "dry_run": true, "api_ok": false, "why": ["rule:VIX期限结构转backwardation|not_fired->fired"], "muted": [], "chars": 476, "head": "*【12\\-07】今天没有新越线。剧本判据仍是「确认金融抑制主导」。*"}
