@@ -193,3 +193,4 @@
 {"ts": "2026-12-04T21:29:23Z", "sent": true, "gate": "send", "dry_run": false, "api_ok": true, "why": ["rule:贵金属板块背离|not_fired->fired"], "muted": [], "chars": 397, "head": "*【12\\-04】今天没有新越线。剧本判据仍是「确认金融抑制主导」。*"}
 {"ts": "2026-12-05T02:40:15Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 396, "head": "*【12\\-05】今天没有新越线。剧本判据仍是「确认金融抑制主导」。*"}
 {"ts": "2026-12-07T14:20:58Z", "sent": false, "gate": "send", "dry_run": true, "api_ok": false, "why": ["rule:VIX期限结构转backwardation|not_fired->fired"], "muted": [], "chars": 476, "head": "*【12\\-07】今天没有新越线。剧本判据仍是「确认金融抑制主导」。*"}
+{"ts": "2026-12-08T02:57:06Z", "sent": true, "gate": "send", "dry_run": false, "api_ok": true, "why": ["rule:COT黄金净多极端|fired_muted->fired"], "muted": ["node:油价出美方舒适区", "node:油价出上界?", "band:油价(布伦特)"], "chars": 663, "head": "*【12\\-08】今天没有新越线。剧本判据仍是「确认金融抑制主导」。*"}
