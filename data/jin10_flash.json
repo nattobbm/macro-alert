@@ -154,7 +154,134 @@
    "meaning": "无固定套话",
    "meaning_lean": "中",
    "meaning_id": null
+  },
+  {
+   "title": "欧洲央行行长拉加德：市场理解欧洲央行的行动方式。",
+   "link": "https://flash.jin10.com/detail/20261209172011359800",
+   "published": "2026-12-09T09:20:11Z",
+   "source": "金十快讯",
+   "tags": [
+    "其他"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "拉加德",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "欧洲央行行长拉加德：欧洲央行完全有能力以审慎的方式作出应对。",
+   "link": "https://flash.jin10.com/detail/20261209172018528800",
+   "published": "2026-12-09T09:20:18Z",
+   "source": "金十快讯",
+   "tags": [
+    "其他"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "拉加德",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "欧洲央行行长拉加德：市场不应对财政主导问题感到担忧。",
+   "link": "https://flash.jin10.com/detail/20261209172042421800",
+   "published": "2026-12-09T09:20:42Z",
+   "source": "金十快讯",
+   "tags": [
+    "其他"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "拉加德",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "欧洲央行行长拉加德：欧洲央行在利率方面处于有利地位。",
+   "link": "https://flash.jin10.com/detail/20261209172143566800",
+   "published": "2026-12-09T09:21:43Z",
+   "source": "金十快讯",
+   "tags": [
+    "其他"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "拉加德",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "欧洲央行行长拉加德：数字欧元持有量将上限设为约3000欧元。",
+   "link": "https://flash.jin10.com/detail/20261209172521882800",
+   "published": "2026-12-09T09:25:21Z",
+   "source": "金十快讯",
+   "tags": [
+    "其他"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "拉加德",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "欧洲央行行长拉加德：人工智能具有变革性，但生产率的提升可能比我们预期的要慢。",
+   "link": "https://flash.jin10.com/detail/20261209173243383800",
+   "published": "2026-12-09T09:32:43Z",
+   "source": "金十快讯",
+   "tags": [
+    "AI链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "拉加德",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【拉加德：欧洲央行已做好准备 必要时继续加息遏制通胀】金十数据12月9日讯，即将卸任的欧洲央行行长拉加德表示，自伊朗战争爆发以来欧洲央行实施的加息措施，使其具备了将通胀率重新降至2%目标水平的良好条件。拉加德在英国《金融时报》一场活动上表示：“面对持续时间长于许多人预期的能源冲击",
+   "link": "https://flash.jin10.com/detail/20261209180055827800",
+   "published": "2026-12-09T10:00:55Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "地缘链"
+   ],
+   "tone": {
+    "hawk": 3,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "拉加德",
+   "meaning": "在铺路，下一步大概率往这个方向走",
+   "meaning_lean": "鹰",
+   "meaning_id": "prepared_to_act"
   }
  ],
- "fetched_at": "2026-12-09T05:01:53Z"
+ "fetched_at": "2026-12-09T14:16:25Z"
 }
