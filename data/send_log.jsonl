@@ -197,3 +197,4 @@
 {"ts": "2026-12-08T06:54:03Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 515, "head": "*【12\\-08】今天没有新越线。剧本判据仍是「确认金融抑制主导」。*"}
 {"ts": "2026-12-08T14:10:40Z", "sent": false, "gate": "send", "dry_run": true, "api_ok": false, "why": ["node:油价出美方舒适区|near->crossed", "node:油价出上界?|near->crossed", "band:油价(布伦特)|near->breached_hi"], "muted": [], "chars": 647, "head": "*【12\\-08】油价出美方舒适区越线、油价出上界?越线、油涨破线。*"}
 {"ts": "2026-12-09T00:03:09Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": ["node:整体借钱环境"], "chars": 603, "head": "*【12\\-09】今天没有新越线。剧本判据仍是「确认金融抑制主导」。*"}
+{"ts": "2026-12-09T05:01:58Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": ["node:日债30年利率"], "chars": 681, "head": "*【12\\-09】今天没有新越线。剧本判据仍是「确认金融抑制主导」。*"}
