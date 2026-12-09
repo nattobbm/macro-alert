@@ -32,6 +32,72 @@
    ],
    "src": "jin10:今日重点关注",
    "kind": "release"
+  },
+  {
+   "date": "2026-12-09",
+   "time_bj": "09:00",
+   "title": "新西兰联储公布利率决议和货币政策声明",
+   "speaker": null,
+   "tags": [
+    "货币链"
+   ],
+   "src": "jin10:今日重点关注",
+   "kind": "release"
+  },
+  {
+   "date": "2026-12-09",
+   "time_bj": "17:10",
+   "title": "欧洲央行行长拉加德发表讲话",
+   "speaker": "拉加德",
+   "tags": [
+    "其他"
+   ],
+   "src": "jin10:今日重点关注",
+   "kind": "speech"
+  },
+  {
+   "date": "2026-12-09",
+   "time_bj": "22:45",
+   "title": "加拿大央行公布利率决议",
+   "speaker": null,
+   "tags": [
+    "货币链"
+   ],
+   "src": "jin10:今日重点关注",
+   "kind": "release"
+  },
+  {
+   "date": "2026-12-09",
+   "time_bj": "23:30",
+   "title": "加拿大央行行长麦克勒姆召开新闻发布会",
+   "speaker": "麦克勒姆",
+   "tags": [
+    "其他"
+   ],
+   "src": "jin10:今日重点关注",
+   "kind": "speech"
+  },
+  {
+   "date": "2026-12-10",
+   "time_bj": "03:00",
+   "title": "美联储FOMC公布利率决议和经济预期摘要",
+   "speaker": null,
+   "tags": [
+    "货币链"
+   ],
+   "src": "jin10:今日重点关注",
+   "kind": "release"
+  },
+  {
+   "date": "2026-12-10",
+   "time_bj": "03:30",
+   "title": "美联储主席沃什召开货币政策新闻发布会",
+   "speaker": "沃什",
+   "tags": [
+    "货币链"
+   ],
+   "src": "jin10:今日重点关注",
+   "kind": "speech"
   }
  ],
  "speeches": [
@@ -90,5 +156,5 @@
    "meaning_id": null
   }
  ],
- "fetched_at": "2026-12-08T14:10:37Z"
+ "fetched_at": "2026-12-09T00:03:06Z"
 }
