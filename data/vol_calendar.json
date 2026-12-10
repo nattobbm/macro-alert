@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-03T14:11:12Z",
+ "generated_at": "2026-12-10T14:21:06Z",
  "window": {
   "start": "2024-08-01",
-  "end": "2026-12-03"
+  "end": "2026-12-10"
  },
- "n_baseline_days": 478,
+ "n_baseline_days": 482,
  "method": "事件日当天|变动|中位数 ÷ 平常日子|变动|中位数；平常=不落在任何事件日的交易日",
  "assets": {
   "spx": {
@@ -14,13 +14,13 @@
    "symbol": "^GSPC",
    "d1": 0.49,
    "d21": 2.4,
-   "d252": 16.7,
-   "n_d1": 586,
-   "n_d21": 566,
-   "n_d252": 335,
-   "recent20": 0.92,
-   "recent20_ratio": 1.88,
-   "recent20_from": "2026-11-04",
+   "d252": 16.6,
+   "n_d1": 591,
+   "n_d21": 571,
+   "n_d252": 340,
+   "recent20": 0.73,
+   "recent20_ratio": 1.49,
+   "recent20_from": "2026-11-11",
    "max_event_day": {
     "FOMC": 2.95,
     "NFP": 5.97,
@@ -34,15 +34,15 @@
    "label_en": "Gold",
    "unit": "%",
    "symbol": "GC=F",
-   "d1": 0.79,
+   "d1": 0.78,
    "d21": 4.6,
-   "d252": 41.4,
-   "n_d1": 589,
-   "n_d21": 569,
-   "n_d252": 338,
-   "recent20": 1.23,
-   "recent20_ratio": 1.57,
-   "recent20_from": "2026-11-05",
+   "d252": 40.8,
+   "n_d1": 594,
+   "n_d21": 574,
+   "n_d252": 343,
+   "recent20": 0.95,
+   "recent20_ratio": 1.22,
+   "recent20_from": "2026-11-12",
    "max_event_day": {
     "FOMC": 4.35,
     "NFP": 3.24,
@@ -59,12 +59,12 @@
    "d1": 0.24,
    "d21": 1.3,
    "d252": 3.7,
-   "n_d1": 589,
-   "n_d21": 569,
-   "n_d252": 338,
-   "recent20": 0.28,
-   "recent20_ratio": 1.16,
-   "recent20_from": "2026-11-05",
+   "n_d1": 594,
+   "n_d21": 574,
+   "n_d252": 343,
+   "recent20": 0.21,
+   "recent20_ratio": 0.87,
+   "recent20_from": "2026-11-12",
    "max_event_day": {
     "FOMC": 1.04,
     "NFP": 1.34,
@@ -79,14 +79,14 @@
    "unit": "bp",
    "symbol": "^TYX",
    "d1": 2.8,
-   "d21": 12.7,
-   "d252": 27.6,
-   "n_d1": 587,
-   "n_d21": 567,
-   "n_d252": 336,
-   "recent20": 2.75,
-   "recent20_ratio": 0.98,
-   "recent20_from": "2026-11-05",
+   "d21": 12.6,
+   "d252": 28.0,
+   "n_d1": 592,
+   "n_d21": 572,
+   "n_d252": 341,
+   "recent20": 1.9,
+   "recent20_ratio": 0.68,
+   "recent20_from": "2026-11-12",
    "max_event_day": {
     "FOMC": 8.0,
     "NFP": 16.2,
@@ -102,13 +102,13 @@
    "symbol": "JPY=X",
    "d1": 0.32,
    "d21": 1.5,
-   "d252": 3.8,
-   "n_d1": 605,
-   "n_d21": 585,
-   "n_d252": 354,
-   "recent20": 0.16,
-   "recent20_ratio": 0.5,
-   "recent20_from": "2026-11-06",
+   "d252": 3.7,
+   "n_d1": 610,
+   "n_d21": 590,
+   "n_d252": 359,
+   "recent20": 0.14,
+   "recent20_ratio": 0.44,
+   "recent20_from": "2026-11-13",
    "max_event_day": {
     "FOMC": 1.91,
     "NFP": 1.71,
@@ -122,15 +122,15 @@
    "label_en": "VIX",
    "unit": "pt",
    "symbol": "^VIX",
-   "d1": 0.72,
+   "d1": 0.73,
    "d21": 2.5,
    "d252": 2.1,
-   "n_d1": 590,
-   "n_d21": 570,
-   "n_d252": 339,
-   "recent20": 1.95,
-   "recent20_ratio": 2.7,
-   "recent20_from": "2026-11-06",
+   "n_d1": 595,
+   "n_d21": 575,
+   "n_d252": 344,
+   "recent20": 1.72,
+   "recent20_ratio": 2.36,
+   "recent20_from": "2026-11-13",
    "max_event_day": {
     "FOMC": 11.75,
     "NFP": 15.29,
@@ -144,14 +144,14 @@
   "FOMC": {
    "label": "议息",
    "label_en": "FOMC",
-   "n": 18,
+   "n": 19,
    "ratio": {
     "spx": 0.9,
     "gold": 0.6,
-    "dxy": 1.6,
-    "us30y": 1.2,
+    "dxy": 1.5,
+    "us30y": 1.4,
     "usdjpy": 1.3,
-    "vix": 1.4
+    "vix": 1.5
    },
    "match": [
     "FOMC",
@@ -202,7 +202,7 @@
     "dxy": 1.0,
     "us30y": 1.2,
     "usdjpy": 0.9,
-    "vix": 1.0
+    "vix": 0.9
    },
    "match": [
     "生产者物价PPI",
@@ -358,16 +358,6 @@
   ]
  },
  "year_plan": [
-  {
-   "date": "2026-12-04",
-   "type": "NFP",
-   "estimated": false
-  },
-  {
-   "date": "2026-12-09",
-   "type": "FOMC",
-   "estimated": false
-  },
   {
    "date": "2026-12-10",
    "type": "CPI",
@@ -642,6 +632,11 @@
    "date": "2027-12-03",
    "type": "NFP",
    "estimated": true
+  },
+  {
+   "date": "2027-12-08",
+   "type": "FOMC",
+   "estimated": false
   }
  ],
  "year_plan_note": "议息=federalreserve.gov 官方（含2027）；非农/CPI/PPI/零售=FRED 官方排期，BLS 只排到当年年底，之后按惯例推算并标 estimated，官方一出自动替换"
