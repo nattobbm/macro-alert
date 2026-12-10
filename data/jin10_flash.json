@@ -98,6 +98,17 @@
    ],
    "src": "jin10:今日重点关注",
    "kind": "speech"
+  },
+  {
+   "date": "2026-12-10",
+   "time_bj": "16:30",
+   "title": "瑞士央行公布利率决议",
+   "speaker": null,
+   "tags": [
+    "货币链"
+   ],
+   "src": "jin10:今日重点关注",
+   "kind": "release"
   }
  ],
  "speeches": [
@@ -281,7 +292,2604 @@
    "meaning": "在铺路，下一步大概率往这个方向走",
    "meaning_lean": "鹰",
    "meaning_id": "prepared_to_act"
+  },
+  {
+   "title": "加拿大央行行长麦克勒姆：有理由对美加达成贸易协议持乐观态度。",
+   "link": "https://flash.jin10.com/detail/20261209234101192800",
+   "published": "2026-12-09T15:41:01Z",
+   "source": "金十快讯",
+   "tags": [
+    "国家博弈"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "麦克勒姆",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "加拿大央行行长麦克勒姆：降低关税将有利于出口，并将降低成本。",
+   "link": "https://flash.jin10.com/detail/20261209234142170800",
+   "published": "2026-12-09T15:41:42Z",
+   "source": "金十快讯",
+   "tags": [
+    "国家博弈"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "麦克勒姆",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "加拿大央行行长麦克勒姆：我们处于中性状态，而中性是一个合适的位置。",
+   "link": "https://flash.jin10.com/detail/20261209234432758800",
+   "published": "2026-12-09T15:44:32Z",
+   "source": "金十快讯",
+   "tags": [
+    "其他"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "麦克勒姆",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "加拿大央行行长麦克勒姆：如果中性利率确实发生变化，也不会变化得很快。",
+   "link": "https://flash.jin10.com/detail/20261209234458582800",
+   "published": "2026-12-09T15:44:58Z",
+   "source": "金十快讯",
+   "tags": [
+    "其他"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "麦克勒姆",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "加拿大央行行长麦克勒姆：我们将在4月重新评估中性区间，其下调的可能性相当低。",
+   "link": "https://flash.jin10.com/detail/20261209234534747800",
+   "published": "2026-12-09T15:45:34Z",
+   "source": "金十快讯",
+   "tags": [
+    "其他"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "麦克勒姆",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "加拿大央行行长麦克勒姆：我们认为改变中性区间不会对货币政策产生实质性影响。",
+   "link": "https://flash.jin10.com/detail/20261209234648186800",
+   "published": "2026-12-09T15:46:48Z",
+   "source": "金十快讯",
+   "tags": [
+    "其他"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "麦克勒姆",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "加拿大央行行长麦克勒姆：仍存在诸多风险，不确定性偏高。前景已有所改善，但风险依然偏高。",
+   "link": "https://flash.jin10.com/detail/20261209234802662800",
+   "published": "2026-12-09T15:48:02Z",
+   "source": "金十快讯",
+   "tags": [
+    "其他"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "麦克勒姆",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "加拿大央行行长麦克勒姆：让通胀持续远高于我们的目标，将伤害所有加拿大人。",
+   "link": "https://flash.jin10.com/detail/20261209235056992800",
+   "published": "2026-12-09T15:50:56Z",
+   "source": "金十快讯",
+   "tags": [
+    "其他"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "麦克勒姆",
+   "meaning": "不会松，先把\"降息\"想法掐掉",
+   "meaning_lean": "鹰",
+   "meaning_id": "inflation_too_high"
+  },
+  {
+   "title": "加拿大央行行长麦克勒姆：1月底决策前将有大量经济信息公布。",
+   "link": "https://flash.jin10.com/detail/20261209235111621800",
+   "published": "2026-12-09T15:51:11Z",
+   "source": "金十快讯",
+   "tags": [
+    "其他"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "麦克勒姆",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "加拿大央行行长麦克勒姆：利率政策处于有利位置，足以应对未来形势。",
+   "link": "https://flash.jin10.com/detail/20261209235157322800",
+   "published": "2026-12-09T15:51:57Z",
+   "source": "金十快讯",
+   "tags": [
+    "其他"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "麦克勒姆",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "加拿大央行行长麦克勒姆：加息不会抑制加拿大经济。",
+   "link": "https://flash.jin10.com/detail/20261209235329887800",
+   "published": "2026-12-09T15:53:29Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "麦克勒姆",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "加拿大央行行长麦克勒姆：我们正在撤出不再需要的刺激措施。",
+   "link": "https://flash.jin10.com/detail/20261209235409246800",
+   "published": "2026-12-09T15:54:09Z",
+   "source": "金十快讯",
+   "tags": [
+    "其他"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "麦克勒姆",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "加拿大央行行长麦克勒姆：我们确实预计消费增长将有所放缓。",
+   "link": "https://flash.jin10.com/detail/20261209235501936800",
+   "published": "2026-12-09T15:55:01Z",
+   "source": "金十快讯",
+   "tags": [
+    "其他"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 1,
+    "lean": "鸽"
+   },
+   "speaker": "麦克勒姆",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "加拿大央行行长麦克勒姆：预计家庭支出将放缓，理由是储蓄率下降。",
+   "link": "https://flash.jin10.com/detail/20261209235537509800",
+   "published": "2026-12-09T15:55:37Z",
+   "source": "金十快讯",
+   "tags": [
+    "其他"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 1,
+    "lean": "鸽"
+   },
+   "speaker": "麦克勒姆",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "加拿大央行行长麦克勒姆：预计12月CPI通胀将因汽油价格下跌而略有降低。",
+   "link": "https://flash.jin10.com/detail/20261209235704968800",
+   "published": "2026-12-09T15:57:04Z",
+   "source": "金十快讯",
+   "tags": [
+    "数据"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "麦克勒姆",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "加拿大央行行长麦克勒姆：经济改善可能为企业提供提价空间。",
+   "link": "https://flash.jin10.com/detail/20261210000304749800",
+   "published": "2026-12-09T16:03:04Z",
+   "source": "金十快讯",
+   "tags": [
+    "其他"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "麦克勒姆",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "加拿大央行行长麦克勒姆：成本压力可能加剧，而油价有所缓和。",
+   "link": "https://flash.jin10.com/detail/20261210000307743800",
+   "published": "2026-12-09T16:03:07Z",
+   "source": "金十快讯",
+   "tags": [
+    "其他"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "麦克勒姆",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "加拿大央行行长麦克勒姆：在决定利率政策时已考虑前两个季度的历史GDP修正数据。",
+   "link": "https://flash.jin10.com/detail/20261210000845092800",
+   "published": "2026-12-09T16:08:45Z",
+   "source": "金十快讯",
+   "tags": [
+    "数据"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "麦克勒姆",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "加拿大央行行长麦克勒姆：央行理事会已就提高利率达成明确共识。",
+   "link": "https://flash.jin10.com/detail/20261210001055772800",
+   "published": "2026-12-09T16:10:55Z",
+   "source": "金十快讯",
+   "tags": [
+    "其他"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "麦克勒姆",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "加拿大央行行长麦克勒姆：加拿大央行无法应对针对性338关税的影响。",
+   "link": "https://flash.jin10.com/detail/20261210002138148800",
+   "published": "2026-12-09T16:21:38Z",
+   "source": "金十快讯",
+   "tags": [
+    "国家博弈"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "麦克勒姆",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【美联储官员预计明年底前再加息50个基点，2028年开始降息】金十数据12月10日讯，美国联邦储备委员会周三公布的预测显示，美联储政策制定者预计，到明年底，短期借贷成本还将累计上升50个基点。预测还显示，随着通胀逐步回落，美联储官员预计将在2028年底前撤销此前的加息举措，转而降",
+   "link": "https://flash.jin10.com/detail/20261210030650632800",
+   "published": "2026-12-09T19:06:50Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 5,
+    "dove": 4,
+    "lean": "鹰"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【分析师：美债市场不买账？沃什治下的点阵图正面临考验】金十数据12月10日讯，分析师Chris Anstey评美联储利率决议：说实话，美国国债市场的反应没有我原本预想的那么大。两年期美债收益率目前仅上涨约1个基点，而在美联储决议公布前，它还曾下跌约3个基点。这可能是因为交易员早已",
+   "link": "https://flash.jin10.com/detail/20261210031354325800",
+   "published": "2026-12-09T19:13:54Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "债务链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储利率和点阵图已公布，如何定调本次决议？沃什待会的讲话，国际黄金走势会反转吗？Richard正在多角度剖析，点击马上看！",
+   "link": "https://flash.jin10.com/detail/20261210031509287800",
+   "published": "2026-12-09T19:15:09Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "黄金链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【标普500指数跌幅扩大 反应投资者对货币政策可能收紧过度的担忧】金十数据12月10日讯，分析师杰德·格雷厄姆评美联储利率决议：美联储如期上调基准利率，并预计2027年还将加息两次。美联储公布政策决定及最新经济预测后，标普500指数跌幅进一步扩大。市场的反应可能反映出投资者担忧：",
+   "link": "https://flash.jin10.com/detail/20261210032427139800",
+   "published": "2026-12-09T19:24:27Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 1,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：美联储投票决定加息，以支持双重使命。",
+   "link": "https://flash.jin10.com/detail/20261210033145721800",
+   "published": "2026-12-09T19:31:45Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：不确定性上升，部分源于地缘政治因素。",
+   "link": "https://flash.jin10.com/detail/20261210033148110800",
+   "published": "2026-12-09T19:31:48Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：未提交点阵图。",
+   "link": "https://flash.jin10.com/detail/20261210033231767800",
+   "published": "2026-12-09T19:32:31Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：委员会将实现物价稳定，这一点值得反复强调。",
+   "link": "https://flash.jin10.com/detail/20261210033237538800",
+   "published": "2026-12-09T19:32:37Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：经济活动正以强劲步伐扩张。",
+   "link": "https://flash.jin10.com/detail/20261210033259408800",
+   "published": "2026-12-09T19:32:59Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：预计我们将在新的一年确定新的做法。",
+   "link": "https://flash.jin10.com/detail/20261210033315272800",
+   "published": "2026-12-09T19:33:15Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：在确定新的做法之前，将继续公布点阵图，预计明年将确定新方案。",
+   "link": "https://flash.jin10.com/detail/20261210033340015800",
+   "published": "2026-12-09T19:33:40Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：今日的政策行动将有助于支持通胀及时回归委员会2%的目标。",
+   "link": "https://flash.jin10.com/detail/20261210033342342800",
+   "published": "2026-12-09T19:33:42Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：第四季度GDP增长似乎相当强劲。",
+   "link": "https://flash.jin10.com/detail/20261210033405394800",
+   "published": "2026-12-09T19:34:05Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "数据"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：消费者支出仍具韧性。",
+   "link": "https://flash.jin10.com/detail/20261210033410911800",
+   "published": "2026-12-09T19:34:10Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "经济扛得住加息——这是给紧缩开绿灯",
+   "meaning_lean": "鹰",
+   "meaning_id": "resilient_consumer"
+  },
+  {
+   "title": "美联储主席沃什：企业固定资产投资正以惊人速度扩张。",
+   "link": "https://flash.jin10.com/detail/20261210033420411800",
+   "published": "2026-12-09T19:34:20Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：科技板块仍是最大驱动力。",
+   "link": "https://flash.jin10.com/detail/20261210033428305800",
+   "published": "2026-12-09T19:34:28Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：人工智能前景广阔，但对恶意行为者的担忧不无道理。",
+   "link": "https://flash.jin10.com/detail/20261210033449932800",
+   "published": "2026-12-09T19:34:49Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "AI链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：上周五的报告显示，失业率印证了经济强劲。",
+   "link": "https://flash.jin10.com/detail/20261210033536899800",
+   "published": "2026-12-09T19:35:36Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "数据"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：积极参与人工智能领域的准备工作与韧性建设。",
+   "link": "https://flash.jin10.com/detail/20261210033540721800",
+   "published": "2026-12-09T19:35:40Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "AI链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：薪资增长与劳动力温和增长相符。",
+   "link": "https://flash.jin10.com/detail/20261210033600818800",
+   "published": "2026-12-09T19:36:00Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：通胀过高。",
+   "link": "https://flash.jin10.com/detail/20261210033601686800",
+   "published": "2026-12-09T19:36:01Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "沃什",
+   "meaning": "不会松，先把\"降息\"想法掐掉",
+   "meaning_lean": "鹰",
+   "meaning_id": "inflation_too_high"
+  },
+  {
+   "title": "美联储主席沃什：美联储对人工智能相关风险保持警惕。",
+   "link": "https://flash.jin10.com/detail/20261210033635212800",
+   "published": "2026-12-09T19:36:35Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "AI链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：观察PCE各组成部分，可见52%的组成部分涨幅高于3%。",
+   "link": "https://flash.jin10.com/detail/20261210033653145800",
+   "published": "2026-12-09T19:36:53Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "数据"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：六个月PCE指标已显示出些许改善。",
+   "link": "https://flash.jin10.com/detail/20261210033710070800",
+   "published": "2026-12-09T19:37:10Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "数据"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：不应过度解读六个月来的改善。",
+   "link": "https://flash.jin10.com/detail/20261210033712505800",
+   "published": "2026-12-09T19:37:12Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：超级智能的进步正在产生重大影响。",
+   "link": "https://flash.jin10.com/detail/20261210033714579800",
+   "published": "2026-12-09T19:37:14Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：经济失衡已影响价格趋势。",
+   "link": "https://flash.jin10.com/detail/20261210033749588800",
+   "published": "2026-12-09T19:37:49Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：这是各种冲击和过去货币政策决策共同作用的结果。",
+   "link": "https://flash.jin10.com/detail/20261210033814483800",
+   "published": "2026-12-09T19:38:14Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：收紧货币政策应会抑制风险偏好。",
+   "link": "https://flash.jin10.com/detail/20261210033820984800",
+   "published": "2026-12-09T19:38:20Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：部分企业和家庭的金融状况已经收紧。",
+   "link": "https://flash.jin10.com/detail/20261210033833594800",
+   "published": "2026-12-09T19:38:33Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：评级最低的公司债券利差已扩大。",
+   "link": "https://flash.jin10.com/detail/20261210033915502800",
+   "published": "2026-12-09T19:39:15Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：消费者将是通胀下降的最大受益者。",
+   "link": "https://flash.jin10.com/detail/20261210033931555800",
+   "published": "2026-12-09T19:39:31Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：家庭借贷成本略有上升，但消费者仍展现出韧性。",
+   "link": "https://flash.jin10.com/detail/20261210033943049800",
+   "published": "2026-12-09T19:39:43Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "经济扛得住加息——这是给紧缩开绿灯",
+   "meaning_lean": "鹰",
+   "meaning_id": "resilient_consumer"
+  },
+  {
+   "title": "美联储主席沃什：自9月加息以来美元升值对通胀构成下行压力。",
+   "link": "https://flash.jin10.com/detail/20261210033949731800",
+   "published": "2026-12-09T19:39:49Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：对美元资产的需求是明确无疑的信心投票。",
+   "link": "https://flash.jin10.com/detail/20261210034018750800",
+   "published": "2026-12-09T19:40:18Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：难以将整体金融状况定性为紧缩。",
+   "link": "https://flash.jin10.com/detail/20261210034035150800",
+   "published": "2026-12-09T19:40:35Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：基于市场的前瞻性通胀指标已朝正确方向变化。",
+   "link": "https://flash.jin10.com/detail/20261210034109129800",
+   "published": "2026-12-09T19:41:09Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：我们对价格稳定的承诺继续在市场中有所体现。",
+   "link": "https://flash.jin10.com/detail/20261210034115979800",
+   "published": "2026-12-09T19:41:15Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：我们确实会监测美元的外汇价值。",
+   "link": "https://flash.jin10.com/detail/20261210034126754800",
+   "published": "2026-12-09T19:41:26Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：无法回避不确定性。",
+   "link": "https://flash.jin10.com/detail/20261210034127388800",
+   "published": "2026-12-09T19:41:27Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：长期通胀补偿仍保持良好锚定。",
+   "link": "https://flash.jin10.com/detail/20261210034145831800",
+   "published": "2026-12-09T19:41:45Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：美联储必须严肃、稳健、审慎、果断。",
+   "link": "https://flash.jin10.com/detail/20261210034147089800",
+   "published": "2026-12-09T19:41:47Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：美联储正运用工具降低通胀。",
+   "link": "https://flash.jin10.com/detail/20261210034206741800",
+   "published": "2026-12-09T19:42:06Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：今日会议前的趋势表明需要采取进一步行动。",
+   "link": "https://flash.jin10.com/detail/20261210034212531800",
+   "published": "2026-12-09T19:42:12Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：必须对通胀向目标水平靠拢抱有信心。",
+   "link": "https://flash.jin10.com/detail/20261210034241483800",
+   "published": "2026-12-09T19:42:41Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：我们的目标是延长经济扩张周期，使其更具持续性、惠及更广泛的领域。",
+   "link": "https://flash.jin10.com/detail/20261210034248344800",
+   "published": "2026-12-09T19:42:48Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：其他央行也在做出类似判断。",
+   "link": "https://flash.jin10.com/detail/20261210034256349800",
+   "published": "2026-12-09T19:42:56Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：今日我们撤回了第二剂宽松措施。",
+   "link": "https://flash.jin10.com/detail/20261210034325718800",
+   "published": "2026-12-09T19:43:25Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 1,
+    "lean": "鸽"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：将在未来几周开始收到工作组的调查结果。",
+   "link": "https://flash.jin10.com/detail/20261210034343306800",
+   "published": "2026-12-09T19:43:43Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：通胀问题并非仅限于美国，因此预计将出现同步收紧。",
+   "link": "https://flash.jin10.com/detail/20261210034345504800",
+   "published": "2026-12-09T19:43:45Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：将在新年根据工作组结果考虑进行更多调整，以改善货币政策的执行。",
+   "link": "https://flash.jin10.com/detail/20261210034348520800",
+   "published": "2026-12-09T19:43:48Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：美联储并未落后于形势。",
+   "link": "https://flash.jin10.com/detail/20261210034403945800",
+   "published": "2026-12-09T19:44:03Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：我们对物价稳定的承诺继续得到市场认可。",
+   "link": "https://flash.jin10.com/detail/20261210034406632800",
+   "published": "2026-12-09T19:44:06Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：经济强劲，劳动力市场基本平衡。",
+   "link": "https://flash.jin10.com/detail/20261210034434463800",
+   "published": "2026-12-09T19:44:34Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：已准备好就通胀问题采取我们已采取的措施。",
+   "link": "https://flash.jin10.com/detail/20261210034437830800",
+   "published": "2026-12-09T19:44:37Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：尚未过度解读近期劳动力数据释放的信号。",
+   "link": "https://flash.jin10.com/detail/20261210034447739800",
+   "published": "2026-12-09T19:44:47Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【沃什：经济增长强劲 美联储将注意力放在通胀上】金十数据12月10日讯，美联储主席沃什表示，货币政策必须发挥自身作用，以平衡总需求与总供给。他指出，经济增长和消费者支出表现强劲，固定投资正以“惊人”的速度增长。美国经济接近充分就业水平。他表示，就业增长放缓反映出劳动力人口增长放缓",
+   "link": "https://flash.jin10.com/detail/20261210034504455800",
+   "published": "2026-12-09T19:45:04Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 2,
+    "lean": "鸽"
+   },
+   "speaker": "沃什",
+   "meaning": "经济扛得住加息——这是给紧缩开绿灯",
+   "meaning_lean": "鹰",
+   "meaning_id": "resilient_consumer"
+  },
+  {
+   "title": "美联储主席沃什：我没有收到来自白宫的其中一封邮件。",
+   "link": "https://flash.jin10.com/detail/20261210034534069800",
+   "published": "2026-12-09T19:45:34Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：我定期与总统进行讨论。",
+   "link": "https://flash.jin10.com/detail/20261210034537403800",
+   "published": "2026-12-09T19:45:37Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：一直关注美国总统特朗普的观点，与他沟通相当有把握。",
+   "link": "https://flash.jin10.com/detail/20261210034606205800",
+   "published": "2026-12-09T19:46:06Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：至于发给其他美联储理事的电子邮件，我是从他们那里得知此事的。他们没有人认为那封电子邮件如此重要。",
+   "link": "https://flash.jin10.com/detail/20261210034718518800",
+   "published": "2026-12-09T19:47:18Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：美国总统特朗普可以就货币政策表达看法，我对各种观点都感兴趣。",
+   "link": "https://flash.jin10.com/detail/20261210034731008800",
+   "published": "2026-12-09T19:47:31Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：货币政策操作是独立的。",
+   "link": "https://flash.jin10.com/detail/20261210034745042800",
+   "published": "2026-12-09T19:47:45Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：股市并非无关紧要，它会影响财富信心和消费。但要用比股市广泛得多的指标来衡量金融状况。",
+   "link": "https://flash.jin10.com/detail/20261210034833751800",
+   "published": "2026-12-09T19:48:33Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：与美国总统特朗普关系良好，乐于与其接触。",
+   "link": "https://flash.jin10.com/detail/20261210034841896800",
+   "published": "2026-12-09T19:48:41Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：过去六周可谓信息量相当丰富。",
+   "link": "https://flash.jin10.com/detail/20261210034929886800",
+   "published": "2026-12-09T19:49:29Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：劳动力市场保持稳健，且处于良好平衡状态。",
+   "link": "https://flash.jin10.com/detail/20261210034931569800",
+   "published": "2026-12-09T19:49:31Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：自上次美联储会议以来，通胀仍略偏高，处于高位。",
+   "link": "https://flash.jin10.com/detail/20261210034938821800",
+   "published": "2026-12-09T19:49:38Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "不会松，先把\"降息\"想法掐掉",
+   "meaning_lean": "鹰",
+   "meaning_id": "inflation_too_high"
+  },
+  {
+   "title": "【沃什反驳美联储已落后于形势的说法】金十数据12月10日讯，被问及有关美联储迄今在应对通胀方面行动不足的看法时，美联储主席沃什予以反驳。“我认为他们错了，“沃什说。他表示，通胀仍然过高，但暗示美联储认为，其应对物价上涨的工作仍在按计划推进。",
+   "link": "https://flash.jin10.com/detail/20261210035016828800",
+   "published": "2026-12-09T19:50:16Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "沃什",
+   "meaning": "不会松，先把\"降息\"想法掐掉",
+   "meaning_lean": "鹰",
+   "meaning_id": "inflation_too_high"
+  },
+  {
+   "title": "【沃什称多项通胀指标显示价格压力】金十数据12月10日讯，据外媒报道，令美联储主席沃什担忧的，并不只是高企的整体通胀率。他再次谈到今年早些时候曾提及的另一种观察通胀的方式：查看价格上涨过快的产品类别所占的比例。近几个月来，超过一半产品类别的价格年涨幅超过3%，远高于美联储设定的2",
+   "link": "https://flash.jin10.com/detail/20261210035106512800",
+   "published": "2026-12-09T19:51:06Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：对日本央行行长植田和男的判断力充满信心。",
+   "link": "https://flash.jin10.com/detail/20261210035135349800",
+   "published": "2026-12-09T19:51:35Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "日本链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：日本央行行长植田和男将基于其经济状况作出判断，不会向其提供建议。",
+   "link": "https://flash.jin10.com/detail/20261210035147748800",
+   "published": "2026-12-09T19:51:47Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "日本链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【沃什暗示点阵图或被取消】金十数据12月10日讯，美联储主席沃什表示，他预计美联储将在“新的一年”调整季度经济预测。沃什倾向于尽可能少提供前瞻指引，甚至不提供前瞻指引。他本人尚未以美联储主席身份参与过点阵图预测。在谈及同事们在美联储点阵图中给出的经济预测时，沃什表示：“我们确定另",
+   "link": "https://flash.jin10.com/detail/20261210035250114800",
+   "published": "2026-12-09T19:52:50Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：对于网络安全风险，“我们正在着手应对”。",
+   "link": "https://flash.jin10.com/detail/20261210035413337800",
+   "published": "2026-12-09T19:54:13Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：华尔街要听到的消息是，我们正在处理此事。",
+   "link": "https://flash.jin10.com/detail/20261210035434383800",
+   "published": "2026-12-09T19:54:34Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：将在预测期内使通胀率降至2%。",
+   "link": "https://flash.jin10.com/detail/20261210035457836800",
+   "published": "2026-12-09T19:54:57Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：（当被问及核心通胀为何攀升时表示）自重返美联储以来，我并不认为通胀已经恶化。",
+   "link": "https://flash.jin10.com/detail/20261210035605228800",
+   "published": "2026-12-09T19:56:05Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：通胀过高，我们的任务是将其降下来。",
+   "link": "https://flash.jin10.com/detail/20261210035612685800",
+   "published": "2026-12-09T19:56:12Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "沃什",
+   "meaning": "不会松，先把\"降息\"想法掐掉",
+   "meaning_lean": "鹰",
+   "meaning_id": "inflation_too_high"
+  },
+  {
+   "title": "美联储主席沃什：我们已经开始将其降下来，考验将是2027年会发生什么。",
+   "link": "https://flash.jin10.com/detail/20261210035634586800",
+   "published": "2026-12-09T19:56:34Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【沃什未收到特朗普施压降息的邮件 但其同僚有收到】金十数据12月10日讯，美联储主席沃什淡化了美国总统特朗普近期转发给美联储理事的一封邮件。特朗普在邮件中敦促美联储降息。沃什周三表示：“你们可能会感到失望，因为我并没有收到那样一封邮件。”他表示，自己会定期与特朗普交流，并称两人关",
+   "link": "https://flash.jin10.com/detail/20261210035656663800",
+   "published": "2026-12-09T19:56:56Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 3,
+    "lean": "鸽"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：通胀源于多重冲击与过往政策决定的叠加。",
+   "link": "https://flash.jin10.com/detail/20261210035659463800",
+   "published": "2026-12-09T19:56:59Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：生产率一直在上升，预计这一趋势将持续。",
+   "link": "https://flash.jin10.com/detail/20261210035721190800",
+   "published": "2026-12-09T19:57:21Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：美国经济正受到正向供给冲击的影响。",
+   "link": "https://flash.jin10.com/detail/20261210035804621800",
+   "published": "2026-12-09T19:58:04Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：潜在GDP因此上升。",
+   "link": "https://flash.jin10.com/detail/20261210035806816800",
+   "published": "2026-12-09T19:58:06Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "数据"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：认为这对未来几个季度的利率决策不太相关。",
+   "link": "https://flash.jin10.com/detail/20261210035825335800",
+   "published": "2026-12-09T19:58:25Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：美国潜力看起来相当不错。",
+   "link": "https://flash.jin10.com/detail/20261210035828973800",
+   "published": "2026-12-09T19:58:28Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：通胀形势看起来不那么乐观，而这正是我们关注的焦点。",
+   "link": "https://flash.jin10.com/detail/20261210035845414800",
+   "published": "2026-12-09T19:58:45Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：美国经济增长目前正处于非常强劲的轨道上。",
+   "link": "https://flash.jin10.com/detail/20261210035916362800",
+   "published": "2026-12-09T19:59:16Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：住房市场承压。",
+   "link": "https://flash.jin10.com/detail/20261210035924747800",
+   "published": "2026-12-09T19:59:24Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：可以让薪水更经用，也应让他们更有能力买房。",
+   "link": "https://flash.jin10.com/detail/20261210040040683800",
+   "published": "2026-12-09T20:00:40Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【沃什：实体经济需要稳定的货币】金十数据12月10日讯，在被问及信用卡债务余额不断攀升的问题时，美联储主席沃什表示，“通胀侵蚀了民众的幸福感”。沃什表示，尽管华尔街的金融机构经常呼吁降低借贷成本，但实体经济中的企业和普通家庭需要“稳定的货币”，以使实际到手收入具有更强的购买力。",
+   "link": "https://flash.jin10.com/detail/20261210040051282800",
+   "published": "2026-12-09T20:00:51Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：美联储可以压低物价水平，可以降低通胀。",
+   "link": "https://flash.jin10.com/detail/20261210040053194800",
+   "published": "2026-12-09T20:00:53Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：住房市场一直朝着错误的方向发展。",
+   "link": "https://flash.jin10.com/detail/20261210040103581800",
+   "published": "2026-12-09T20:01:03Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：部分数据中心面临相当紧张的条件。",
+   "link": "https://flash.jin10.com/detail/20261210040117883800",
+   "published": "2026-12-09T20:01:17Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "AI链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：我们理解住房市场比其他这些资产市场承受的痛苦更大。",
+   "link": "https://flash.jin10.com/detail/20261210040231724800",
+   "published": "2026-12-09T20:02:31Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：（当被问及为何特朗普的通话未列入其公开日程时表示）这反映了我的日程安排，而该安排可能会被打断。",
+   "link": "https://flash.jin10.com/detail/20261210040305175800",
+   "published": "2026-12-09T20:03:05Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：我们正走在履行国会授权使命的正确轨道上。",
+   "link": "https://flash.jin10.com/detail/20261210040307303800",
+   "published": "2026-12-09T20:03:07Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：我们刚刚进行了一场激烈的内部讨论。",
+   "link": "https://flash.jin10.com/detail/20261210040345061800",
+   "published": "2026-12-09T20:03:45Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：对联邦公开市场委员会会议桌上的审慎讨论印象深刻。",
+   "link": "https://flash.jin10.com/detail/20261210040346939800",
+   "published": "2026-12-09T20:03:46Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：失业金申领人数是劳动力市场的最佳指标。",
+   "link": "https://flash.jin10.com/detail/20261210040522178800",
+   "published": "2026-12-09T20:05:22Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：维持失业率稳定所需的新增非农就业人数高于零，但尚不确定具体是多少。",
+   "link": "https://flash.jin10.com/detail/20261210040535866800",
+   "published": "2026-12-09T20:05:35Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "数据"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：职位空缺的增加表明，一些人员流动可能即将出现。",
+   "link": "https://flash.jin10.com/detail/20261210040611415800",
+   "published": "2026-12-09T20:06:11Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：未见大量裁员。",
+   "link": "https://flash.jin10.com/detail/20261210040612515800",
+   "published": "2026-12-09T20:06:12Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：对劳动力市场状况感到相当放心。",
+   "link": "https://flash.jin10.com/detail/20261210040640766800",
+   "published": "2026-12-09T20:06:40Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：货币政策正助力推动通胀回落。",
+   "link": "https://flash.jin10.com/detail/20261210040714959800",
+   "published": "2026-12-09T20:07:14Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：不需要很多正面的就业数据就能维持失业率处于低位。",
+   "link": "https://flash.jin10.com/detail/20261210040735521800",
+   "published": "2026-12-09T20:07:35Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "数据"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：自10月以来金融环境已收紧。",
+   "link": "https://flash.jin10.com/detail/20261210040814636800",
+   "published": "2026-12-09T20:08:14Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：我预计2027年沟通方式将发生变化。",
+   "link": "https://flash.jin10.com/detail/20261210040824362800",
+   "published": "2026-12-09T20:08:24Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【沃什认为，抑制通胀不必以股市下跌为代价】金十数据12月10日讯，综合外媒报道，美联储主席沃什回应了一个问题：美联储是否需要刺破高企的股价，才能抑制消费经济的热度。沃什表示，他对此采取更广泛的视角。金融市场的其他领域更为重要。他说：“当我考虑金融环境时，我首先关注的并不是股市的表",
+   "link": "https://flash.jin10.com/detail/20261210040827005800",
+   "published": "2026-12-09T20:08:27Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：不会在没有提前通知的情况下做出改变。",
+   "link": "https://flash.jin10.com/detail/20261210040855723800",
+   "published": "2026-12-09T20:08:55Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：一个工作组将在1月会议上向委员会作简报。",
+   "link": "https://flash.jin10.com/detail/20261210040900383800",
+   "published": "2026-12-09T20:09:00Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：可能会就工作组举行一系列公开会议。",
+   "link": "https://flash.jin10.com/detail/20261210040912768800",
+   "published": "2026-12-09T20:09:12Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储主席沃什：特别工作组报告最终将对外公开。",
+   "link": "https://flash.jin10.com/detail/20261210040932115800",
+   "published": "2026-12-09T20:09:32Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【沃什为美联储近期应对通胀的表现辩护】金十数据12月10日讯，据华尔街日报报道，美联储主席沃什为美联储近期应对通胀的表现作出辩护，对截至10月底的月度统计数据所显示的物价涨幅加快迹象提出异议。“我丝毫不想给人以对此感到乐观的印象，但我不认为通胀形势正在恶化，“沃什说。他指的是自今",
+   "link": "https://flash.jin10.com/detail/20261210040941920800",
+   "published": "2026-12-09T20:09:41Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【沃什称非常信任日本央行行长植田和男的判断】金十数据12月10日讯，美联储主席凯文·沃什周三表示，他“非常信任”日本央行行长植田和男的判断。沃什表示，这位日本央行行长“会根据自己的判断，作出他认为合适的决定……我们在这里也会这么做”。他补充说：“我绝不会认为他会就央行应该采取何种",
+   "link": "https://flash.jin10.com/detail/20261210041155953800",
+   "published": "2026-12-09T20:11:55Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "日本链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【沃什承认部分行业金融状况明显收紧，但整体难言“紧”】金十数据12月10日讯，华尔街一直关注的一个重大问题是：沃什在多大程度上会将近期金融环境收紧视为一种潜在的抵消因素，以减少央行为抑制通胀而可能需要采取的加息措施。从他的表态来看，他对近期金融环境的变化相对认可，尽管他将这一变化",
+   "link": "https://flash.jin10.com/detail/20261210042252925800",
+   "published": "2026-12-09T20:22:52Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 3,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【大和资本：美联储高估了明年通胀居高不下的程度】金十数据12月10日讯，大和资本市场首席美国经济学家劳伦斯·沃瑟：我仍然认为，美联储高估了通胀在明年持续居高不下的程度。点阵图显示，官员们对长期利率的看法已经发生变化（沃什也暗示潜在GDP有所提高），这意味着美国经济或许能够承受更高",
+   "link": "https://flash.jin10.com/detail/20261210042526974800",
+   "published": "2026-12-09T20:25:26Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "数据"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【沃什：美联储今年已两次撤回宽松措施】金十数据12月10日讯，据外媒报道，今年早些时候美联储加息时，沃什将这一举措描述为“撤回一部分宽松政策”。经济学家据此认为，沃什并不认为货币政策正在抑制经济增长。今天，沃什再次强调了这一说法，称委员会“又撤回了第二部分宽松政策”。",
+   "link": "https://flash.jin10.com/detail/20261210043041080800",
+   "published": "2026-12-09T20:30:41Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 3,
+    "lean": "鸽"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【沃什被问及是否讨论过加快加息步伐】金十数据12月10日讯，据外媒报道，有记者问沃什，美联储内部是否讨论过加快加息步伐的必要性。他没有进一步谈论政策前景，只是重申，美联储采取政策行动的“标准”是有把握确认潜在通胀正在以“明确且足够快的速度”向2%的目标迈进。",
+   "link": "https://flash.jin10.com/detail/20261210043419707800",
+   "published": "2026-12-09T20:34:19Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 2,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【沃什：最看重的就业市场指标是初请失业金人数】金十数据12月10日讯，美联储主席沃什表示，他估计就业增长的盈亏平衡点（即就业增长不再导致失业率上升的临界水平）“高于零”，但他“无法确定具体高出多少”。在衡量劳动力市场的内在强度时，沃什表示，他最看重的劳动力市场内在强度指标是初请失",
+   "link": "https://flash.jin10.com/detail/20261210044002120800",
+   "published": "2026-12-09T20:40:02Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "数据"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【分析师：周三的发布会或是沃什迄今为止最具实质内容的演讲】金十数据12月10日讯，分析师Andrew Ackerman：周三的新闻发布会，似乎是沃什迄今为止最有实质内容、最完美的一次演讲。他在冗长的开场陈述中透露了不少值得关注的信息，包括人工智能的发展，以及美联储将对金融体系的脆",
+   "link": "https://flash.jin10.com/detail/20261210044501180800",
+   "published": "2026-12-09T20:45:01Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "AI链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【金十数据整理：美联储利率决议及沃什发布会重点一览】",
+   "link": "https://flash.jin10.com/detail/20261210044757106800",
+   "published": "2026-12-09T20:47:57Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "债务链",
+    "AI链",
+    "数据"
+   ],
+   "tone": {
+    "hawk": 7,
+    "dove": 2,
+    "lean": "鹰"
+   },
+   "speaker": "沃什",
+   "meaning": "不会松，先把\"降息\"想法掐掉",
+   "meaning_lean": "鹰",
+   "meaning_id": "inflation_too_high"
+  },
+  {
+   "title": "【美联储加息后美债收益率先涨后跌】金十数据12月10日讯，美联储主席沃什召开新闻发布会期间，美债收益率涨势逐渐消退。沃什重申，美联储理事会致力于推动通胀回落至2%的目标水平。官员们公布的经济预测则显示，未来仍有进一步收紧货币政策的空间。美联储宣布加息后，美债收益率随即上升，这一决",
+   "link": "https://flash.jin10.com/detail/20261210045343509800",
+   "published": "2026-12-09T20:53:43Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "债务链"
+   ],
+   "tone": {
+    "hawk": 2,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "沃什",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
   }
  ],
- "fetched_at": "2026-12-09T14:16:25Z"
+ "fetched_at": "2026-12-10T04:05:09Z"
 }
