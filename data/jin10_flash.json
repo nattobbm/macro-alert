@@ -1,28 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-07",
-   "time_bj": "17:15",
-   "title": "英国央行行长贝利发表讲话",
-   "speaker": "贝利",
-   "tags": [
-    "其他"
-   ],
-   "src": "jin10:今日重点关注",
-   "kind": "speech"
-  },
-  {
-   "date": "2026-12-07",
-   "time_bj": "21:30",
-   "title": "埃尔南德斯德科斯出席欧洲央行行长候选人听证会",
-   "speaker": null,
-   "tags": [
-    "其他"
-   ],
-   "src": "jin10:今日重点关注",
-   "kind": "speech"
-  },
-  {
    "date": "2026-12-08",
    "time_bj": "11:30",
    "title": "澳洲联储公布利率决议",
@@ -109,63 +87,53 @@
    ],
    "src": "jin10:今日重点关注",
    "kind": "release"
+  },
+  {
+   "date": "2026-12-11",
+   "time_bj": "22:40",
+   "title": "美联储古尔斯比发表讲话",
+   "speaker": "古尔斯比",
+   "tags": [
+    "货币链"
+   ],
+   "src": "jin10:今日重点关注",
+   "kind": "speech"
+  },
+  {
+   "date": "2026-12-11",
+   "time_bj": "22:40",
+   "title": "美联储巴尔金发表讲话",
+   "speaker": "巴尔金",
+   "tags": [
+    "货币链"
+   ],
+   "src": "jin10:今日重点关注",
+   "kind": "speech"
+  },
+  {
+   "date": "2026-12-12",
+   "time_bj": "03:00",
+   "title": "美联储理事沃勒发表讲话",
+   "speaker": "沃勒",
+   "tags": [
+    "货币链"
+   ],
+   "src": "jin10:今日重点关注",
+   "kind": "speech"
+  },
+  {
+   "date": "2026-12-12",
+   "time_bj": "03:15",
+   "title": "美联储理事丽莎·库克发表讲话",
+   "speaker": "丽莎·库克",
+   "tags": [
+    "货币链"
+   ],
+   "src": "jin10:今日重点关注",
+   "kind": "speech"
   }
  ],
  "speeches": [
-  {
-   "title": "英国央行行长贝利：路线图是里程碑，而非终点。",
-   "link": "https://flash.jin10.com/detail/20261207172420919800",
-   "published": "2026-12-07T09:24:20Z",
-   "source": "金十快讯",
-   "tags": [
-    "其他"
-   ],
-   "tone": {
-    "hawk": 0,
-    "dove": 0,
-    "lean": "中性"
-   },
-   "speaker": "贝利",
-   "meaning": "无固定套话",
-   "meaning_lean": "中",
-   "meaning_id": null
-  },
-  {
-   "title": "英国央行行长贝利：预计永久性结算框架将于2028年年中前到位。",
-   "link": "https://flash.jin10.com/detail/20261207172435659800",
-   "published": "2026-12-07T09:24:35Z",
-   "source": "金十快讯",
-   "tags": [
-    "其他"
-   ],
-   "tone": {
-    "hawk": 0,
-    "dove": 0,
-    "lean": "中性"
-   },
-   "speaker": "贝利",
-   "meaning": "无固定套话",
-   "meaning_lean": "中",
-   "meaning_id": null
-  },
-  {
-   "title": "英国央行行长贝利：预计数字债券将于2027年第一季度发行。",
-   "link": "https://flash.jin10.com/detail/20261207172504091800",
-   "published": "2026-12-07T09:25:04Z",
-   "source": "金十快讯",
-   "tags": [
-    "其他"
-   ],
-   "tone": {
-    "hawk": 0,
-    "dove": 0,
-    "lean": "中性"
-   },
-   "speaker": "贝利",
-   "meaning": "无固定套话",
-   "meaning_lean": "中",
-   "meaning_id": null
-  },
   {
    "title": "欧洲央行行长拉加德：市场理解欧洲央行的行动方式。",
    "link": "https://flash.jin10.com/detail/20261209172011359800",
@@ -2891,5 +2859,5 @@
    "meaning_id": null
   }
  ],
- "fetched_at": "2026-12-10T14:21:00Z"
+ "fetched_at": "2026-12-11T06:34:08Z"
 }
