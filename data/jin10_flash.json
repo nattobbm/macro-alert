@@ -1,17 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-08",
-   "time_bj": "11:30",
-   "title": "澳洲联储公布利率决议",
-   "speaker": null,
-   "tags": [
-    "货币链"
-   ],
-   "src": "jin10:今日重点关注",
-   "kind": "release"
-  },
-  {
    "date": "2026-12-09",
    "time_bj": "09:00",
    "title": "新西兰联储公布利率决议和货币政策声明",
@@ -2857,7 +2846,1648 @@
    "meaning": "无固定套话",
    "meaning_lean": "中",
    "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：经济增长一直稳健。",
+   "link": "https://flash.jin10.com/detail/20261211224650472800",
+   "published": "2026-12-11T14:46:50Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：就业市场稳定。",
+   "link": "https://flash.jin10.com/detail/20261211224653587800",
+   "published": "2026-12-11T14:46:53Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：问题领域一直是通胀。",
+   "link": "https://flash.jin10.com/detail/20261211224658111800",
+   "published": "2026-12-11T14:46:58Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：我支持加息。",
+   "link": "https://flash.jin10.com/detail/20261211224720905800",
+   "published": "2026-12-11T14:47:20Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：通胀充其量只是停滞，甚至可能正朝错误方向发展。",
+   "link": "https://flash.jin10.com/detail/20261211224734035800",
+   "published": "2026-12-11T14:47:34Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：此前利好的通胀数据只是短暂现象。",
+   "link": "https://flash.jin10.com/detail/20261211224845740800",
+   "published": "2026-12-11T14:48:45Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：美联储确实有可能行动滞后。",
+   "link": "https://flash.jin10.com/detail/20261211224930496800",
+   "published": "2026-12-11T14:49:30Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【古尔斯比：支持加息 因为通胀有可能正朝错误方向发展】金十数据12月11日讯，美联储古尔斯比最新发表讲话：“美国的经济增长一直稳健，就业市场也稳定，但问题领域一直是通胀。目前通胀充其量只是停滞，甚至可能正朝错误方向发展，此前利好的通胀数据只是短暂现象，所以我支持加息，美联储有可能",
+   "link": "https://flash.jin10.com/detail/20261211224959078800",
+   "published": "2026-12-11T14:49:59Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 2,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：令人不安的是，通胀正转向需求过剩。",
+   "link": "https://flash.jin10.com/detail/20261211225111236800",
+   "published": "2026-12-11T14:51:11Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：服务业通胀显示，其驱动因素已从供给冲击转向需求过热的过度需求。",
+   "link": "https://flash.jin10.com/detail/20261211225138065800",
+   "published": "2026-12-11T14:51:38Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：美联储主席沃什将其沉稳冷静（的行事风格）带到了美联储。",
+   "link": "https://flash.jin10.com/detail/20261211225608349800",
+   "published": "2026-12-11T14:56:08Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：对于拥有许多传统和历史悠久的组织来说，“打破常规”是件好事。",
+   "link": "https://flash.jin10.com/detail/20261211225612380800",
+   "published": "2026-12-11T14:56:12Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：未收到美国总统特朗普助手的电子邮件。",
+   "link": "https://flash.jin10.com/detail/20261211225717881800",
+   "published": "2026-12-11T14:57:17Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：认真对待对美联储的批评，无论批评者是谁。",
+   "link": "https://flash.jin10.com/detail/20261211225721277800",
+   "published": "2026-12-11T14:57:21Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：保持美联储的公信力至关重要。",
+   "link": "https://flash.jin10.com/detail/20261211225742284800",
+   "published": "2026-12-11T14:57:42Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：在一个存在调查、有人被称为“疯子”的环境中，我们需要尽可能多的信誉资本。",
+   "link": "https://flash.jin10.com/detail/20261211225932395800",
+   "published": "2026-12-11T14:59:32Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：尽管大家都在谈论人工智能数据中心以及英伟达(NVDA.O)对经济的推动，但真正推动经济的主要因素一直是消费者支出。",
+   "link": "https://flash.jin10.com/detail/20261211225959282800",
+   "published": "2026-12-11T14:59:59Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "AI链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【美联储古尔斯比：没收到特朗普助手要求我们降息的邮件】金十数据12月11日讯，美联储古尔斯比最新发表讲话：“令人不安的是，通胀正转向需求过剩。服务业通胀显示，其驱动因素已从供给冲击转向需求过热的过度需求。我没收到美国总统特朗普助手的电子邮件，但我认真对待对美联储的批评，无论批评者",
+   "link": "https://flash.jin10.com/detail/20261211230054931800",
+   "published": "2026-12-11T15:00:54Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 2,
+    "lean": "鸽"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：对未来的炒作越多，当前经济就越可能过热。",
+   "link": "https://flash.jin10.com/detail/20261211230154811800",
+   "published": "2026-12-11T15:01:54Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：人工智能领域的快速投资，与说它是支撑经济的主要因素，是两回事；认为它大到不能倒，是错误的。",
+   "link": "https://flash.jin10.com/detail/20261211230210720800",
+   "published": "2026-12-11T15:02:10Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "AI链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：美联储的部分职责在于解释。",
+   "link": "https://flash.jin10.com/detail/20261211230456261800",
+   "published": "2026-12-11T15:04:56Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：美联储必须采取行动，并重建公信力。",
+   "link": "https://flash.jin10.com/detail/20261211230537266800",
+   "published": "2026-12-11T15:05:37Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：如果我们在6个月前就知道通胀并未开始回落且将持续，我们本会采取不同的行动。",
+   "link": "https://flash.jin10.com/detail/20261211230638827800",
+   "published": "2026-12-11T15:06:38Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "在给加息铺路，但用\"如果\"留了退路",
+   "meaning_lean": "鹰",
+   "meaning_id": "cond_hike"
+  },
+  {
+   "title": "美联储古尔斯比：美联储存在落后的风险。",
+   "link": "https://flash.jin10.com/detail/20261211230645256800",
+   "published": "2026-12-11T15:06:45Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：不后悔在2025年对降息持异议。",
+   "link": "https://flash.jin10.com/detail/20261211230824829800",
+   "published": "2026-12-11T15:08:24Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 1,
+    "lean": "鸽"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：我们已经看到，一年多以来通胀并未消退。",
+   "link": "https://flash.jin10.com/detail/20261211230827142800",
+   "published": "2026-12-11T15:08:27Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：随着形势发展，可能需要采取更激进的措施。",
+   "link": "https://flash.jin10.com/detail/20261211230830221800",
+   "published": "2026-12-11T15:08:30Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：加息路径的陡峭程度将取决于通胀。",
+   "link": "https://flash.jin10.com/detail/20261211230838297800",
+   "published": "2026-12-11T15:08:38Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：目前并不存在与就业使命之间的权衡取舍。",
+   "link": "https://flash.jin10.com/detail/20261211230921646800",
+   "published": "2026-12-11T15:09:21Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：通胀才是问题所在。",
+   "link": "https://flash.jin10.com/detail/20261211230923461800",
+   "published": "2026-12-11T15:09:23Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：如果通胀恶化，加息路径将更加陡峭。",
+   "link": "https://flash.jin10.com/detail/20261211231004384800",
+   "published": "2026-12-11T15:10:04Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：CPI服务业通胀仍然非常高，没有改善。",
+   "link": "https://flash.jin10.com/detail/20261211231009709800",
+   "published": "2026-12-11T15:10:09Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "数据"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【古尔斯比：美联储可能要采取更激进的措施】金十数据12月11日讯，美联储古尔斯比最新发表讲话：“美联储必须采取行动，并重建公信力。如果我们在6个月前就知道通胀并未开始回落且将持续，我们本会采取不同的行动。所以，美联储存在落后的风险。不后悔在2025年对降息持异议，因为我们已经看到",
+   "link": "https://flash.jin10.com/detail/20261211231101723800",
+   "published": "2026-12-11T15:11:01Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "数据"
+   ],
+   "tone": {
+    "hawk": 2,
+    "dove": 1,
+    "lean": "鹰"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "在给加息铺路，但用\"如果\"留了退路",
+   "meaning_lean": "鹰",
+   "meaning_id": "cond_hike"
+  },
+  {
+   "title": "美联储古尔斯比：目前并不明显存在过热。",
+   "link": "https://flash.jin10.com/detail/20261211231218940800",
+   "published": "2026-12-11T15:12:18Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：数据中心驱动的通胀可能开始扩散。",
+   "link": "https://flash.jin10.com/detail/20261211231258142800",
+   "published": "2026-12-11T15:12:58Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "AI链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：令人担忧的是，我们正看到供给冲击型通胀正向需求冲击型通胀转变。",
+   "link": "https://flash.jin10.com/detail/20261211231345843800",
+   "published": "2026-12-11T15:13:45Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：消费电子通胀由溢出效应推动。",
+   "link": "https://flash.jin10.com/detail/20261211231351750800",
+   "published": "2026-12-11T15:13:51Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "别国的事在影响我们，我们的决定不完全自主",
+   "meaning_lean": "中",
+   "meaning_id": "spillover"
+  },
+  {
+   "title": "美联储古尔斯比：无论我是支持加息还是降息，我都会解释我这样做的原因。",
+   "link": "https://flash.jin10.com/detail/20261211231504070800",
+   "published": "2026-12-11T15:15:04Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 1,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【古尔斯比：人工智能的投资并非“大而不能倒”】金十数据12月11日讯，美联储古尔斯比最新发表讲话：“对未来的炒作越多，当前经济就越可能过热。人工智能领域的快速投资，与说它是支撑经济的主要因素，是两回事，认为它大到不能倒，是错误的。数据中心驱动的通胀可能开始扩散。令人担忧的是，我们",
+   "link": "https://flash.jin10.com/detail/20261211232124741800",
+   "published": "2026-12-11T15:21:24Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "AI链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 1,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储古尔斯比：我仍然认为就业市场相当强劲。",
+   "link": "https://flash.jin10.com/detail/20261211232154996800",
+   "published": "2026-12-11T15:21:55Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "国内新闻",
+   "link": "https://flash.jin10.com/detail/20261211233327394800",
+   "published": "2026-12-11T15:33:27Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "日本链",
+    "地缘链",
+    "AI链",
+    "数据"
+   ],
+   "tone": {
+    "hawk": 2,
+    "dove": 1,
+    "lean": "鹰"
+   },
+   "speaker": "古尔斯比",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储巴尔金：消费与人工智能投资热潮推动经济持续增长。",
+   "link": "https://flash.jin10.com/detail/20261211231442179800",
+   "published": "2026-12-11T15:14:42Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "AI链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "巴尔金",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储巴尔金：消费者支出依然活跃，人们有工作，工资持平至上涨。",
+   "link": "https://flash.jin10.com/detail/20261211231451637800",
+   "published": "2026-12-11T15:14:51Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "巴尔金",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储巴尔金：目前处于一个劳动力不增长的“奇怪”劳动力市场中。",
+   "link": "https://flash.jin10.com/detail/20261211232030658800",
+   "published": "2026-12-11T15:20:30Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "巴尔金",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储巴尔金：如今雇主认为劳动力市场是平衡的。",
+   "link": "https://flash.jin10.com/detail/20261211232033827800",
+   "published": "2026-12-11T15:20:33Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "巴尔金",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储巴尔金：人工智能将对劳动力市场产生变革性影响，但迄今为止其影响仅局限于特定职业。",
+   "link": "https://flash.jin10.com/detail/20261211232052898800",
+   "published": "2026-12-11T15:20:52Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "AI链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "巴尔金",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储巴尔金：人工智能劳动力转型的关键问题在于其发生速度有多快，以及岗位与技能错配的程度有多大。",
+   "link": "https://flash.jin10.com/detail/20261211232200959800",
+   "published": "2026-12-11T15:22:00Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "AI链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "巴尔金",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【美联储巴尔金：美国现在的劳动力市场“很奇怪”】金十数据12月11日讯，美联储巴尔金最新发表讲话：“消费与人工智能投资热潮推动经济持续增长。消费者支出依然活跃，人们有工作，工资持平至上涨。但我们目前处于一个劳动力不增长的‘奇怪’劳动力市场中。我认为人工智能将对劳动力市场产生变革性",
+   "link": "https://flash.jin10.com/detail/20261211232302620800",
+   "published": "2026-12-11T15:23:02Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "AI链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "巴尔金",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储巴尔金：只要就业市场保持健康，就很难看出有什么会促使人们缩减开支。",
+   "link": "https://flash.jin10.com/detail/20261211232724196800",
+   "published": "2026-12-11T15:27:24Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "巴尔金",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储巴尔金：很难看到2027年劳动力市场出现回落。",
+   "link": "https://flash.jin10.com/detail/20261211232842832800",
+   "published": "2026-12-11T15:28:42Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "巴尔金",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储巴尔金：企业显示出转嫁更高成本的决心。",
+   "link": "https://flash.jin10.com/detail/20261212000153022800",
+   "published": "2026-12-11T16:01:53Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "巴尔金",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储巴尔金：希望汽油价格能降低整体通胀。",
+   "link": "https://flash.jin10.com/detail/20261212000157534800",
+   "published": "2026-12-11T16:01:57Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "巴尔金",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储巴尔金：在人工智能建设之外，未见过热迹象。",
+   "link": "https://flash.jin10.com/detail/20261212000201879800",
+   "published": "2026-12-11T16:02:01Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "AI链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "巴尔金",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储巴尔金：我倾向于以缓慢而稳定的方式加息。",
+   "link": "https://flash.jin10.com/detail/20261212000355026800",
+   "published": "2026-12-11T16:03:55Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "巴尔金",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储巴尔金：没有收到美国总统特朗普助手关于货币政策的电子邮件。",
+   "link": "https://flash.jin10.com/detail/20261212000431238800",
+   "published": "2026-12-11T16:04:31Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "巴尔金",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储巴尔金：美联储必须从“大局”视角审视市场状况，而非关注每日波动。",
+   "link": "https://flash.jin10.com/detail/20261212000441135800",
+   "published": "2026-12-11T16:04:41Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "巴尔金",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储巴尔金：任何股市下跌的关键问题在于它如何影响消费支出和投资等实际变量。",
+   "link": "https://flash.jin10.com/detail/20261212000446783800",
+   "published": "2026-12-11T16:04:46Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "巴尔金",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储巴尔金：需求下降的程度，有助于降低通胀。",
+   "link": "https://flash.jin10.com/detail/20261212000451420800",
+   "published": "2026-12-11T16:04:51Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "巴尔金",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储巴尔金：我认为当前经济并未出现大范围过热，但需求和消费在广泛层面上表现强劲。",
+   "link": "https://flash.jin10.com/detail/20261212000458849800",
+   "published": "2026-12-11T16:04:58Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "巴尔金",
+   "meaning": "经济扛得住加息——这是给紧缩开绿灯",
+   "meaning_lean": "鹰",
+   "meaning_id": "resilient_consumer"
+  },
+  {
+   "title": "美联储巴尔金：进一步收紧政策的程度仍是一个需要判断的问题，官员们正在评估通胀来源和需求影响。",
+   "link": "https://flash.jin10.com/detail/20261212000503211800",
+   "published": "2026-12-11T16:05:03Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "巴尔金",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储巴尔金：我认为通胀预期并未出现上行，并希望美联储的行动能防止这种情况发生。",
+   "link": "https://flash.jin10.com/detail/20261212000509066800",
+   "published": "2026-12-11T16:05:09Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "巴尔金",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【美联储巴尔金：倾向于渐进加息 市场表现不足以否定此前加息决定】金十数据12月12日讯，里士满联储主席巴尔金表示，企业正面临广泛的成本上涨压力，并有意将成本转嫁给消费者，预计相关涨价行动将在明年第一季度明显增加。他称，目前就业市场仍然强劲，经济尚未出现全面过热，消费需求整体保持旺",
+   "link": "https://flash.jin10.com/detail/20261212011439950800",
+   "published": "2026-12-11T17:14:39Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 4,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "巴尔金",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：由于点阵图释放了适当的鹰派信号，因此支持加息25个基点，且没有提出异议。",
+   "link": "https://flash.jin10.com/detail/20261212031327679800",
+   "published": "2026-12-11T19:13:27Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：12月加息25个基点、明年1月再加息25个基点，效果相当于12月一次性加息幅度更大。",
+   "link": "https://flash.jin10.com/detail/20261212031351598800",
+   "published": "2026-12-11T19:13:51Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 3,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：不会透露是否预计2027年会有两次或三次加息。",
+   "link": "https://flash.jin10.com/detail/20261212031408291800",
+   "published": "2026-12-11T19:14:08Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：美联储多年来一直在等待价格冲击消退；这种可能性仍存在，但美联储需要确保其能够持续。",
+   "link": "https://flash.jin10.com/detail/20261212031416051800",
+   "published": "2026-12-11T19:14:16Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：“看穿”个别供给冲击的前提是不会再有新的冲击到来；这可能使通胀预期面临风险。",
+   "link": "https://flash.jin10.com/detail/20261212031557890800",
+   "published": "2026-12-11T19:15:57Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：“确实”收到了美国总统特朗普的电子邮件，“读了之后删掉了”。",
+   "link": "https://flash.jin10.com/detail/20261212031644110800",
+   "published": "2026-12-11T19:16:44Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：美国总统特朗普的邮件中没有任何不同或新内容，因此未影响任何人的想法。",
+   "link": "https://flash.jin10.com/detail/20261212031655513800",
+   "published": "2026-12-11T19:16:55Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：刚刚举行了一场选举，生活成本问题处于“核心位置”；现在降息只会让情况更糟。",
+   "link": "https://flash.jin10.com/detail/20261212031747516800",
+   "published": "2026-12-11T19:17:47Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 1,
+    "lean": "鸽"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：核心通胀变化不大，仍未达到美联储所需水平。",
+   "link": "https://flash.jin10.com/detail/20261212031856897800",
+   "published": "2026-12-11T19:18:56Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：美联储可以“进行几次”加息，看看通胀是否会下降；如果通胀不降，美联储可能不得不采取更多行动。",
+   "link": "https://flash.jin10.com/detail/20261212031943802800",
+   "published": "2026-12-11T19:19:43Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：只要美联储向市场释放偏向加息的信号，就能产生美联储所需的影响；这表明沟通是有帮助的。",
+   "link": "https://flash.jin10.com/detail/20261212032007909800",
+   "published": "2026-12-11T19:20:07Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 1,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：美联储“正在处理”在网络安全风险上的问题。",
+   "link": "https://flash.jin10.com/detail/20261212032121923800",
+   "published": "2026-12-11T19:21:21Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【美联储理事沃勒：12月与1月各加息25个基点相当于一次更大幅度加息】金十数据12月12日讯，美联储理事沃勒表示，他支持12月加息25个基点，未提出异议，因为点阵图已释放适当的鹰派信号。他认为，12月和明年1月各加息25个基点，效果相当于12月一次性大幅加息。沃勒称，核心通胀仍未",
+   "link": "https://flash.jin10.com/detail/20261212032403245800",
+   "published": "2026-12-11T19:24:03Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 6,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "沃勒",
+   "meaning": "在给加息铺路，但用\"如果\"留了退路",
+   "meaning_lean": "鹰",
+   "meaning_id": "cond_hike"
+  },
+  {
+   "title": "美联储理事沃勒：如果人工智能领域通过股票或公司债券出现回调，那也没关系，其中涉及的损失是资本主义的一部分。",
+   "link": "https://flash.jin10.com/detail/20261212032600781800",
+   "published": "2026-12-11T19:26:00Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "AI链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：在沟通方面，不认为有必要抛弃这一有用的工具。",
+   "link": "https://flash.jin10.com/detail/20261212032751518800",
+   "published": "2026-12-11T19:27:51Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：最大的担忧是受监管银行对人工智能热潮及其融资的风险敞口。",
+   "link": "https://flash.jin10.com/detail/20261212032757634800",
+   "published": "2026-12-11T19:27:57Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "AI链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：改善住房可负担性的最佳途径是改善供应，而这取决于一系列地方性问题。",
+   "link": "https://flash.jin10.com/detail/20261212033035246800",
+   "published": "2026-12-11T19:30:35Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：通过巴塞尔III资本规则是一个关键转折点。新资本规则体现了常识性方法。",
+   "link": "https://flash.jin10.com/detail/20261212033525561800",
+   "published": "2026-12-11T19:35:25Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：此次选举结果与我的预期“大不相同”，这可能会对美联储未来的人事任命产生影响。",
+   "link": "https://flash.jin10.com/detail/20261212033554638800",
+   "published": "2026-12-11T19:35:54Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：政府由不同政治力量分掌意味着，任何能够获得通过的人事任命，都必须来自政治立场光谱的中间位置。",
+   "link": "https://flash.jin10.com/detail/20261212033613303800",
+   "published": "2026-12-11T19:36:13Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：地区银行业务改革进展顺利，希望到2027年底大部分改革能够完成。",
+   "link": "https://flash.jin10.com/detail/20261212033633688800",
+   "published": "2026-12-11T19:36:33Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：美联储内部职能集中化工作进展顺利。",
+   "link": "https://flash.jin10.com/detail/20261212033717558800",
+   "published": "2026-12-11T19:37:17Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：失业率一直“惊人地稳定”，但这并不一定意味着它是健康的。",
+   "link": "https://flash.jin10.com/detail/20261212033855929800",
+   "published": "2026-12-11T19:38:55Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "数据"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：担心劳动力市场缺乏足够的流动，但这不是货币政策能够解决的问题。",
+   "link": "https://flash.jin10.com/detail/20261212033933763800",
+   "published": "2026-12-11T19:39:33Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：每月就业增长在0至5万人之间，这或许就是“新常态”。",
+   "link": "https://flash.jin10.com/detail/20261212033956268800",
+   "published": "2026-12-11T19:39:56Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "美联储理事沃勒：第四季度增长可能在2.5%左右。",
+   "link": "https://flash.jin10.com/detail/20261212034005646800",
+   "published": "2026-12-11T19:40:05Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "沃勒",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【美联储库克：明年5月21日将召开金融稳定会议】金十数据12月12日讯，美联储理事丽莎·库克表示，美联储将于2027年5月21日召开金融稳定会议，重点讨论家庭参与金融市场的结构性变化、风险承担增加，以及人工智能发展带来的金融稳定风险，尤其是AI基础设施投资、华尔街应用及网络安全问",
+   "link": "https://flash.jin10.com/detail/20261212033922192800",
+   "published": "2026-12-11T19:39:22Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "AI链"
+   ],
+   "tone": {
+    "hawk": 0,
+    "dove": 0,
+    "lean": "中性"
+   },
+   "speaker": "丽莎·库克",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
+  },
+  {
+   "title": "【美联储理事库克：通胀已扩大至更广泛领域 至少还需加息两至三次】金十数据12月12日讯，美联储理事丽莎·库克表示，通胀压力已变得更加广泛，美联储必须控制通胀，此前的加息幅度仍不够，至少还需要加息两至三次。她称，劳动力市场整体保持平衡且相对稳定，目前主要关注失业率，因为就业人数数据",
+   "link": "https://flash.jin10.com/detail/20261212041025571800",
+   "published": "2026-12-11T20:10:25Z",
+   "source": "金十快讯",
+   "tags": [
+    "货币链",
+    "AI链",
+    "数据"
+   ],
+   "tone": {
+    "hawk": 3,
+    "dove": 0,
+    "lean": "鹰"
+   },
+   "speaker": "丽莎·库克",
+   "meaning": "无固定套话",
+   "meaning_lean": "中",
+   "meaning_id": null
   }
  ],
- "fetched_at": "2026-12-11T14:10:44Z"
+ "fetched_at": "2026-12-12T06:31:29Z"
 }
