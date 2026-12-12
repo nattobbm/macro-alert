@@ -206,3 +206,4 @@
 {"ts": "2026-12-11T10:37:13Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 515, "head": "*【12\\-11】今天没有新越线。剧本判据仍是「确认金融抑制主导」。*"}
 {"ts": "2026-12-11T14:10:48Z", "sent": false, "gate": "skip", "dry_run": true, "api_ok": null, "why": [], "muted": ["band:油价(布伦特)"], "chars": 540, "head": "*【12\\-11】今天没有新越线。剧本判据仍是「确认金融抑制主导」。*"}
 {"ts": "2026-12-12T06:31:36Z", "sent": true, "gate": "send", "dry_run": false, "api_ok": true, "why": ["judge:None|确认金融抑制主导->判据未触发"], "muted": ["node:大盘单日大跌"], "chars": 772, "head": "*【12\\-12】市场在为「更松」定价：判据未触发。*"}
+{"ts": "2026-12-12T10:44:42Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 639, "head": "*【12\\-12】今天没有新越线。*"}
