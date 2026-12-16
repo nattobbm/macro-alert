@@ -211,3 +211,4 @@
 {"ts": "2026-12-15T10:46:50Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": ["node:油价出下界?"], "chars": 939, "head": "*【12\\-15】今天没有新越线。*"}
 {"ts": "2026-12-15T14:21:23Z", "sent": false, "gate": "skip", "dry_run": true, "api_ok": null, "why": [], "muted": [], "chars": 938, "head": "*【12\\-15】今天没有新越线。*"}
 {"ts": "2026-12-15T15:07:04Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 938, "head": "*【12\\-15】今天没有新越线。*"}
+{"ts": "2026-12-16T06:31:13Z", "sent": true, "gate": "send", "dry_run": false, "api_ok": true, "why": ["node:整体借钱环境|near->crossed"], "muted": [], "chars": 624, "head": "*【12\\-16】整体借钱环境越线。*"}
