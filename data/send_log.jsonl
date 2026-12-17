@@ -218,3 +218,4 @@
 {"ts": "2026-12-17T01:36:03Z", "sent": true, "gate": "send", "dry_run": false, "api_ok": true, "why": ["rule:SOFR持续高于IORB（准备金稀缺信号）|not_fired->fired"], "muted": [], "chars": 517, "head": "*【12\\-17】今天没有新越线。*"}
 {"ts": "2026-12-17T14:16:32Z", "sent": false, "gate": "skip", "dry_run": true, "api_ok": null, "why": [], "muted": ["node:油价出下界?"], "chars": 421, "head": "*【12\\-17】今天没有新越线。*"}
 {"ts": "2026-12-17T18:22:51Z", "sent": true, "gate": "send", "dry_run": false, "api_ok": true, "why": ["rule:黄金突破关键位|fired_muted->fired"], "muted": ["band:油价(布伦特)"], "chars": 446, "head": "*【12\\-17】今天没有新越线。*"}
+{"ts": "2026-12-17T23:52:23Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 420, "head": "*【12\\-17】今天没有新越线。*"}
