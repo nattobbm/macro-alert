@@ -215,3 +215,4 @@
 {"ts": "2026-12-16T09:20:31Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 592, "head": "*【12\\-16】今天没有新越线。*"}
 {"ts": "2026-12-16T14:11:29Z", "sent": false, "gate": "skip", "dry_run": true, "api_ok": null, "why": [], "muted": [], "chars": 531, "head": "*【12\\-16】今天没有新越线。*"}
 {"ts": "2026-12-16T21:41:52Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 532, "head": "*【12\\-16】今天没有新越线。*"}
+{"ts": "2026-12-17T01:36:03Z", "sent": true, "gate": "send", "dry_run": false, "api_ok": true, "why": ["rule:SOFR持续高于IORB（准备金稀缺信号）|not_fired->fired"], "muted": [], "chars": 517, "head": "*【12\\-17】今天没有新越线。*"}
