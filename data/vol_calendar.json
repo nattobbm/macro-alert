@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-10T14:21:06Z",
+ "generated_at": "2026-12-17T18:22:48Z",
  "window": {
   "start": "2024-08-01",
-  "end": "2026-12-10"
+  "end": "2026-12-17"
  },
- "n_baseline_days": 482,
+ "n_baseline_days": 488,
  "method": "事件日当天|变动|中位数 ÷ 平常日子|变动|中位数；平常=不落在任何事件日的交易日",
  "assets": {
   "spx": {
@@ -12,15 +12,15 @@
    "label_en": "S&P 500",
    "unit": "%",
    "symbol": "^GSPC",
-   "d1": 0.49,
+   "d1": 0.5,
    "d21": 2.4,
    "d252": 16.6,
-   "n_d1": 591,
-   "n_d21": 571,
-   "n_d252": 340,
-   "recent20": 0.73,
-   "recent20_ratio": 1.49,
-   "recent20_from": "2026-11-11",
+   "n_d1": 597,
+   "n_d21": 577,
+   "n_d252": 346,
+   "recent20": 1.09,
+   "recent20_ratio": 2.19,
+   "recent20_from": "2026-11-19",
    "max_event_day": {
     "FOMC": 2.95,
     "NFP": 5.97,
@@ -34,15 +34,15 @@
    "label_en": "Gold",
    "unit": "%",
    "symbol": "GC=F",
-   "d1": 0.78,
+   "d1": 0.79,
    "d21": 4.6,
-   "d252": 40.8,
-   "n_d1": 594,
-   "n_d21": 574,
-   "n_d252": 343,
-   "recent20": 0.95,
-   "recent20_ratio": 1.22,
-   "recent20_from": "2026-11-12",
+   "d252": 40.1,
+   "n_d1": 599,
+   "n_d21": 579,
+   "n_d252": 348,
+   "recent20": 1.44,
+   "recent20_ratio": 1.82,
+   "recent20_from": "2026-11-19",
    "max_event_day": {
     "FOMC": 4.35,
     "NFP": 3.24,
@@ -58,13 +58,13 @@
    "symbol": "DX-Y.NYB",
    "d1": 0.24,
    "d21": 1.3,
-   "d252": 3.7,
-   "n_d1": 594,
-   "n_d21": 574,
-   "n_d252": 343,
-   "recent20": 0.21,
-   "recent20_ratio": 0.87,
-   "recent20_from": "2026-11-12",
+   "d252": 3.8,
+   "n_d1": 599,
+   "n_d21": 579,
+   "n_d252": 348,
+   "recent20": 0.22,
+   "recent20_ratio": 0.9,
+   "recent20_from": "2026-11-19",
    "max_event_day": {
     "FOMC": 1.04,
     "NFP": 1.34,
@@ -80,13 +80,13 @@
    "symbol": "^TYX",
    "d1": 2.8,
    "d21": 12.6,
-   "d252": 28.0,
-   "n_d1": 592,
-   "n_d21": 572,
-   "n_d252": 341,
-   "recent20": 1.9,
-   "recent20_ratio": 0.68,
-   "recent20_from": "2026-11-12",
+   "d252": 28.2,
+   "n_d1": 597,
+   "n_d21": 577,
+   "n_d252": 346,
+   "recent20": 2.45,
+   "recent20_ratio": 0.88,
+   "recent20_from": "2026-11-19",
    "max_event_day": {
     "FOMC": 8.0,
     "NFP": 16.2,
@@ -100,15 +100,15 @@
    "label_en": "Yen",
    "unit": "%",
    "symbol": "JPY=X",
-   "d1": 0.32,
+   "d1": 0.3,
    "d21": 1.5,
-   "d252": 3.7,
-   "n_d1": 610,
-   "n_d21": 590,
-   "n_d252": 359,
-   "recent20": 0.14,
-   "recent20_ratio": 0.44,
-   "recent20_from": "2026-11-13",
+   "d252": 3.6,
+   "n_d1": 615,
+   "n_d21": 595,
+   "n_d252": 364,
+   "recent20": 0.17,
+   "recent20_ratio": 0.57,
+   "recent20_from": "2026-11-20",
    "max_event_day": {
     "FOMC": 1.91,
     "NFP": 1.71,
@@ -124,13 +124,13 @@
    "symbol": "^VIX",
    "d1": 0.73,
    "d21": 2.5,
-   "d252": 2.1,
-   "n_d1": 595,
-   "n_d21": 575,
-   "n_d252": 344,
-   "recent20": 1.72,
-   "recent20_ratio": 2.36,
-   "recent20_from": "2026-11-13",
+   "d252": 2.2,
+   "n_d1": 600,
+   "n_d21": 580,
+   "n_d252": 349,
+   "recent20": 1.74,
+   "recent20_ratio": 2.38,
+   "recent20_from": "2026-11-20",
    "max_event_day": {
     "FOMC": 11.75,
     "NFP": 15.29,
@@ -150,7 +150,7 @@
     "gold": 0.6,
     "dxy": 1.5,
     "us30y": 1.4,
-    "usdjpy": 1.3,
+    "usdjpy": 1.4,
     "vix": 1.5
    },
    "match": [
@@ -184,7 +184,7 @@
     "gold": 0.8,
     "dxy": 0.9,
     "us30y": 1.4,
-    "usdjpy": 1.0,
+    "usdjpy": 1.1,
     "vix": 1.0
    },
    "match": [
@@ -358,21 +358,6 @@
   ]
  },
  "year_plan": [
-  {
-   "date": "2026-12-10",
-   "type": "CPI",
-   "estimated": false
-  },
-  {
-   "date": "2026-12-15",
-   "type": "PPI",
-   "estimated": false
-  },
-  {
-   "date": "2026-12-16",
-   "type": "RETAIL",
-   "estimated": false
-  },
   {
    "date": "2027-01-01",
    "type": "NFP",
@@ -637,6 +622,21 @@
    "date": "2027-12-08",
    "type": "FOMC",
    "estimated": false
+  },
+  {
+   "date": "2027-12-13",
+   "type": "CPI",
+   "estimated": true
+  },
+  {
+   "date": "2027-12-14",
+   "type": "PPI",
+   "estimated": true
+  },
+  {
+   "date": "2027-12-15",
+   "type": "RETAIL",
+   "estimated": true
   }
  ],
  "year_plan_note": "议息=federalreserve.gov 官方（含2027）；非农/CPI/PPI/零售=FRED 官方排期，BLS 只排到当年年底，之后按惯例推算并标 estimated，官方一出自动替换"
