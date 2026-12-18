@@ -220,3 +220,4 @@
 {"ts": "2026-12-17T18:22:51Z", "sent": true, "gate": "send", "dry_run": false, "api_ok": true, "why": ["rule:黄金突破关键位|fired_muted->fired"], "muted": ["band:油价(布伦特)"], "chars": 446, "head": "*【12\\-17】今天没有新越线。*"}
 {"ts": "2026-12-17T23:52:23Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 420, "head": "*【12\\-17】今天没有新越线。*"}
 {"ts": "2026-12-18T14:06:35Z", "sent": false, "gate": "send", "dry_run": true, "api_ok": false, "why": ["rule:油价跨出80-90美元区间|not_fired->fired", "node:油价出美方舒适区|near->crossed", "node:油价出上界?|near->crossed", "band:油价(布伦特)|near->breached_hi"], "muted": ["node:常备回购工具SRF有人用吗"], "chars": 516, "head": "*【12\\-18】油价出美方舒适区越线、油价出上界?越线、油涨破线。*"}
+{"ts": "2026-12-18T18:06:12Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": ["node:整体借钱环境"], "chars": 408, "head": "*【12\\-18】今天没有新越线。*"}
