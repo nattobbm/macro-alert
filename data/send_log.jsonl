@@ -223,3 +223,4 @@
 {"ts": "2026-12-18T18:06:12Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": ["node:整体借钱环境"], "chars": 408, "head": "*【12\\-18】今天没有新越线。*"}
 {"ts": "2026-12-18T23:53:17Z", "sent": true, "gate": "send", "dry_run": false, "api_ok": true, "why": ["rule:30年重上8-18前高（财政压制失败）|not_fired->fired", "node:30年利率回到高点?|near->crossed"], "muted": [], "chars": 358, "head": "*【12\\-18】30年利率回到高点?越线。*"}
 {"ts": "2026-12-21T14:11:36Z", "sent": false, "gate": "skip", "dry_run": true, "api_ok": null, "why": [], "muted": ["node:常备回购工具SRF有人用吗"], "chars": 307, "head": "*【12\\-21】今天没有新越线。*"}
+{"ts": "2026-12-21T21:39:42Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 359, "head": "*【12\\-21】今天没有新越线。*"}
