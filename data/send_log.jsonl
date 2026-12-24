@@ -230,3 +230,4 @@
 {"ts": "2026-12-23T00:44:08Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 430, "head": "*【12\\-23】今天没有新越线。*"}
 {"ts": "2026-12-23T14:21:21Z", "sent": false, "gate": "skip", "dry_run": true, "api_ok": null, "why": [], "muted": [], "chars": 417, "head": "*【12\\-23】今天没有新越线。*"}
 {"ts": "2026-12-23T19:34:29Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 417, "head": "*【12\\-23】今天没有新越线。*"}
+{"ts": "2026-12-24T00:46:02Z", "sent": true, "gate": "send", "dry_run": false, "api_ok": true, "why": ["node:日债30年利率|near->crossed", "judge:None|判据未触发->回到需求侧紧缩链"], "muted": [], "chars": 517, "head": "*【12\\-24】市场在为「更紧」定价：回到需求侧紧缩链。*"}
