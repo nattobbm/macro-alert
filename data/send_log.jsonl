@@ -233,3 +233,4 @@
 {"ts": "2026-12-24T00:46:02Z", "sent": true, "gate": "send", "dry_run": false, "api_ok": true, "why": ["node:日债30年利率|near->crossed", "judge:None|判据未触发->回到需求侧紧缩链"], "muted": [], "chars": 517, "head": "*【12\\-24】市场在为「更紧」定价：回到需求侧紧缩链。*"}
 {"ts": "2026-12-24T14:10:52Z", "sent": false, "gate": "skip", "dry_run": true, "api_ok": null, "why": [], "muted": ["node:油价出美方舒适区", "node:油价出上界?", "band:油价(布伦特)"], "chars": 563, "head": "*【12\\-24】今天没有新越线。剧本判据仍是「回到需求侧紧缩链」。*"}
 {"ts": "2026-12-24T19:30:34Z", "sent": true, "gate": "send", "dry_run": false, "api_ok": true, "why": ["node:油价出美方舒适区|near->crossed", "node:油价出上界?|near->crossed", "band:油价(布伦特)|near->breached_hi"], "muted": [], "chars": 519, "head": "*【12\\-24】油价出美方舒适区越线、油价出上界?越线、油涨破线。*"}
+{"ts": "2026-12-25T00:41:02Z", "sent": true, "gate": "send", "dry_run": false, "api_ok": true, "why": ["rule:SOFR持续高于IORB（准备金稀缺信号）|not_fired->fired"], "muted": [], "chars": 436, "head": "*【12\\-25】今天没有新越线。剧本判据仍是「回到需求侧紧缩链」。*"}
