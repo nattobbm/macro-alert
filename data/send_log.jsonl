@@ -237,3 +237,4 @@
 {"ts": "2026-12-25T14:15:32Z", "sent": false, "gate": "send", "dry_run": true, "api_ok": false, "why": ["rule:油价跨出80-90美元区间|fired_muted->fired"], "muted": [], "chars": 447, "head": "*【12\\-25】今天没有新越线。剧本判据仍是「回到需求侧紧缩链」。*"}
 {"ts": "2026-12-25T19:17:46Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 447, "head": "*【12\\-25】今天没有新越线。剧本判据仍是「回到需求侧紧缩链」。*"}
 {"ts": "2026-12-26T00:32:08Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 436, "head": "*【12\\-26】今天没有新越线。剧本判据仍是「回到需求侧紧缩链」。*"}
+{"ts": "2026-12-28T14:19:47Z", "sent": false, "gate": "skip", "dry_run": true, "api_ok": null, "why": [], "muted": ["band:日元(USDJPY)"], "chars": 567, "head": "*【12\\-28】今天没有新越线。剧本判据仍是「回到需求侧紧缩链」。*"}
