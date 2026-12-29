@@ -239,3 +239,4 @@
 {"ts": "2026-12-26T00:32:08Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 436, "head": "*【12\\-26】今天没有新越线。剧本判据仍是「回到需求侧紧缩链」。*"}
 {"ts": "2026-12-28T14:19:47Z", "sent": false, "gate": "skip", "dry_run": true, "api_ok": null, "why": [], "muted": ["band:日元(USDJPY)"], "chars": 567, "head": "*【12\\-28】今天没有新越线。剧本判据仍是「回到需求侧紧缩链」。*"}
 {"ts": "2026-12-28T23:20:26Z", "sent": true, "gate": "send", "dry_run": false, "api_ok": true, "why": ["rule:10年期实际利率突破|skipped->fired", "rule:黄金突破关键位|skipped->fired"], "muted": ["node:外国央行借美元(FIMA)"], "chars": 498, "head": "*【12\\-28】今天没有新越线。剧本判据仍是「回到需求侧紧缩链」。*"}
+{"ts": "2026-12-29T03:13:09Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 523, "head": "*【12\\-29】今天没有新越线。剧本判据仍是「回到需求侧紧缩链」。*"}
