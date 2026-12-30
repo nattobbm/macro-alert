@@ -243,3 +243,4 @@
 {"ts": "2026-12-29T14:09:48Z", "sent": false, "gate": "skip", "dry_run": true, "api_ok": null, "why": [], "muted": [], "chars": 544, "head": "*【12\\-29】今天没有新越线。剧本判据仍是「回到需求侧紧缩链」。*"}
 {"ts": "2026-12-29T20:45:47Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": ["node:油价出美方舒适区", "node:油价出上界?", "band:油价(布伦特)"], "chars": 695, "head": "*【12\\-29】今天没有新越线。剧本判据仍是「回到需求侧紧缩链」。*"}
 {"ts": "2026-12-30T01:34:05Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 505, "head": "*【12\\-30】今天没有新越线。剧本判据仍是「回到需求侧紧缩链」。*"}
+{"ts": "2026-12-30T14:14:50Z", "sent": false, "gate": "skip", "dry_run": true, "api_ok": null, "why": [], "muted": ["band:油价(布伦特)"], "chars": 549, "head": "*【12\\-30】今天没有新越线。剧本判据仍是「回到需求侧紧缩链」。*"}
