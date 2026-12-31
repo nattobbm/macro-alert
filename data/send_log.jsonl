@@ -245,3 +245,4 @@
 {"ts": "2026-12-30T01:34:05Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 505, "head": "*【12\\-30】今天没有新越线。剧本判据仍是「回到需求侧紧缩链」。*"}
 {"ts": "2026-12-30T14:14:50Z", "sent": false, "gate": "skip", "dry_run": true, "api_ok": null, "why": [], "muted": ["band:油价(布伦特)"], "chars": 549, "head": "*【12\\-30】今天没有新越线。剧本判据仍是「回到需求侧紧缩链」。*"}
 {"ts": "2026-12-30T20:12:48Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 486, "head": "*【12\\-30】今天没有新越线。剧本判据仍是「回到需求侧紧缩链」。*"}
+{"ts": "2026-12-31T01:18:07Z", "sent": true, "gate": "send", "dry_run": false, "api_ok": true, "why": ["judge:None|回到需求侧紧缩链->判据未触发"], "muted": [], "chars": 539, "head": "*【12\\-31】市场在为「更松」定价：判据未触发。*"}
