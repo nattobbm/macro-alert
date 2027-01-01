@@ -249,3 +249,4 @@
 {"ts": "2026-12-31T14:19:24Z", "sent": false, "gate": "send", "dry_run": true, "api_ok": false, "why": ["rule:SRF常备回购被动用|not_fired->fired", "node:常备回购工具SRF有人用吗|quiet->crossed"], "muted": ["band:油价(布伦特)"], "chars": 587, "head": "*【12\\-31】常备回购工具SRF有人用吗越线。*"}
 {"ts": "2026-12-31T20:31:07Z", "sent": true, "gate": "send", "dry_run": false, "api_ok": true, "why": ["rule:油价急升（供给冲击）|not_fired->fired", "node:油价出上界?|near->crossed", "node:油价单日暴涨|quiet->crossed", "node:油价出美方舒适区|near->crossed", "band:油价(布伦特)|near->breached_hi"], "muted": [], "chars": 640, "head": "*【12\\-31】油价出上界?越线、油价单日暴涨越线、油价出美方舒适区越线。*"}
 {"ts": "2027-01-01T01:37:54Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 458, "head": "*【01\\-01】今天没有新越线。*"}
+{"ts": "2027-01-01T14:08:57Z", "sent": false, "gate": "skip", "dry_run": true, "api_ok": null, "why": [], "muted": [], "chars": 428, "head": "*【01\\-01】今天没有新越线。*"}
