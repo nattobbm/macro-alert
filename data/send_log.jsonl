@@ -250,3 +250,4 @@
 {"ts": "2026-12-31T20:31:07Z", "sent": true, "gate": "send", "dry_run": false, "api_ok": true, "why": ["rule:油价急升（供给冲击）|not_fired->fired", "node:油价出上界?|near->crossed", "node:油价单日暴涨|quiet->crossed", "node:油价出美方舒适区|near->crossed", "band:油价(布伦特)|near->breached_hi"], "muted": [], "chars": 640, "head": "*【12\\-31】油价出上界?越线、油价单日暴涨越线、油价出美方舒适区越线。*"}
 {"ts": "2027-01-01T01:37:54Z", "sent": false, "gate": "skip", "dry_run": false, "api_ok": null, "why": [], "muted": [], "chars": 458, "head": "*【01\\-01】今天没有新越线。*"}
 {"ts": "2027-01-01T14:08:57Z", "sent": false, "gate": "skip", "dry_run": true, "api_ok": null, "why": [], "muted": [], "chars": 428, "head": "*【01\\-01】今天没有新越线。*"}
+{"ts": "2027-01-01T20:50:32Z", "sent": true, "gate": "send", "dry_run": false, "api_ok": true, "why": ["rule:油价跨出80-90美元区间|fired_muted->fired"], "muted": [], "chars": 428, "head": "*【01\\-01】今天没有新越线。*"}
